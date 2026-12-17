@@ -4,152 +4,319 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Bordentown Creamery | Website concept</title>
+<title>Bordentown Creamery | Ice cream on Route 206, Bordentown NJ (concept)</title>
+<meta name="description" content="Cones, sundaes, shakes, family sundae kits and pup cups at Bordentown Creamery, 680 US-206, Bordentown NJ.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root{--sun:#f4e300;--choc:#3b1f1a;--berry:#ff4d8d;--cream:#fffaf0;--mint:#b8f2e6}
+:root{
+ --sun:#F4E300;--choc:#3B1F1A;--berry:#FF4D8D;--milk:#FFFCEB;
+ --r:6px;--line:3px solid var(--choc);--pop:5px 5px 0 var(--choc);
+ --spring:cubic-bezier(.34,1.56,.64,1);--out:cubic-bezier(.23,1,.32,1);
+}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font:17px/1.6 Nunito,system-ui,sans-serif;color:var(--choc);background:var(--cream);overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:600 17px/1.6 Nunito,system-ui,sans-serif;color:var(--choc);background:var(--milk);overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:.005em}
-.note{background:var(--choc);color:#ffe9a8;font-size:13px;text-align:center;padding:7px 16px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.02;text-wrap:balance}
+:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
 .g{padding-inline:max(5vw,16px)}
 .in{max-width:1240px;margin:auto}
-header{position:sticky;top:0;z-index:9;background:var(--sun);border-bottom:3px solid var(--choc)}
-nav{display:flex;align-items:center;gap:28px;padding-block:12px}
-.logo{font-family:"Lilita One",sans-serif;font-size:26px;text-decoration:none;line-height:1}
-.logo small{display:block;font:800 11px Nunito,sans-serif;letter-spacing:.02em}
-nav ul{display:flex;gap:24px;list-style:none;font-weight:800;margin-left:auto}
-nav ul a{text-decoration:none}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--choc);color:#fff;font-weight:800;text-decoration:none;border:3px solid var(--choc);transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.pink{background:var(--berry);border-color:var(--choc);color:#fff;box-shadow:4px 4px 0 var(--choc)}
-.btn.line{background:transparent;color:var(--choc)}
-.hero{background:var(--sun);overflow:hidden}
-.hero .in{display:grid;grid-template-columns:1.05fr .95fr;align-items:end;min-height:min(640px,82vh)}
-.hero .copy{padding-block:60px 70px}
-.hero h1{font-size:clamp(48px,7.4vw,104px);margin-bottom:22px}
-.hero h1 span{display:block;-webkit-text-stroke:3px var(--choc);color:var(--sun)}
-.hero p{font-size:19px;max-width:30em;font-weight:700;margin-bottom:28px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero .pic{align-self:stretch;position:relative}
-.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
-.proof{display:flex;gap:16px 34px;flex-wrap:wrap;margin-top:30px;font-weight:800}
-.proof b{font-family:"Lilita One",sans-serif;font-size:34px;display:block;line-height:1}
-.ticker{background:var(--berry);color:#fff;border-block:3px solid var(--choc);overflow:hidden;white-space:nowrap}
-.ticker div{display:inline-block;padding:12px 0;font-family:"Lilita One",sans-serif;font-size:22px;animation:roll 28s linear infinite}
-@keyframes roll{to{transform:translateX(-50%)}}
-section{padding-block:clamp(56px,8vw,110px)}
-h2{font-size:clamp(38px,5.4vw,70px);margin-bottom:14px}
-.lede{max-width:36em;font-size:18px;margin-bottom:40px}
-.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.item{background:#fff;border:3px solid var(--choc);border-radius:26px;overflow:hidden;box-shadow:6px 6px 0 var(--choc)}
-.item img{aspect-ratio:4/3.4;object-fit:cover;width:100%;border-bottom:3px solid var(--choc)}
-.item div{padding:18px 20px 22px}
-.item h3{font-size:28px;margin-bottom:6px}
-.item p{font-size:15.5px}
-.kits{background:var(--berry);color:#fff;border-block:3px solid var(--choc)}
-.kits .in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.kits h2{color:#fff}
-.kits .frame{border:3px solid var(--choc);border-radius:32px;overflow:hidden;box-shadow:10px 10px 0 var(--choc);transform:rotate(-2deg)}
-.kits .frame img{aspect-ratio:1;object-fit:cover;width:100%}
+.note{background:var(--choc);color:#FFF3B0;font-size:13px;text-align:center;padding:7px 16px}
+
+/* buttons: one style, three colors */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border:var(--line);border-radius:var(--r);background:var(--berry);color:#fff;font-weight:800;font-size:16px;text-decoration:none;box-shadow:var(--pop);cursor:pointer;
+ transition:transform .18s var(--out),box-shadow .18s var(--out)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--choc)}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--choc);transition-duration:.06s}
+.btn.choc{background:var(--choc);color:#fff}
+.btn.sun{background:var(--sun);color:var(--choc)}
+.btn svg{width:18px;height:18px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--sun);border-bottom:var(--line)}
+nav{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font-family:"Lilita One",sans-serif;font-size:27px;line-height:1;text-decoration:none}
+.logo small{display:block;font:800 12px Nunito,sans-serif;margin-top:3px}
+nav ul{display:flex;gap:6px;list-style:none;margin-left:auto;font-weight:800}
+nav ul a{display:block;padding:8px 12px;border-radius:var(--r);text-decoration:none;transition:background .2s}
+nav ul a:hover{background:rgba(59,31,26,.1)}
+nav .btn{min-height:44px;padding:0 18px}
+
+/* hero */
+.hero{background:var(--sun);border-bottom:var(--line);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:min(680px,calc(100svh - 110px));padding-block:48px 64px}
+.hero h1{font-size:clamp(40px,5.2vw,68px);margin-bottom:22px}
+.ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.ln>span{display:block;transform:translateY(110%);animation:up .9s var(--out) forwards;animation-delay:calc(.08s + var(--i,0)*.09s)}
+@keyframes up{to{transform:none}}
+.hero p{font-size:19px;max-width:29em;margin-bottom:28px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.rise{opacity:0;transform:translateY(16px);animation:rise .7s var(--out) forwards;animation-delay:var(--d,.4s)}
+@keyframes rise{to{opacity:1;transform:none}}
+.proof{display:flex;gap:14px 30px;flex-wrap:wrap;margin-top:30px;font-weight:800;font-size:15px}
+.proof b{font-family:"Lilita One",sans-serif;font-weight:400;font-size:32px;display:block;line-height:1}
+
+.collage{position:relative;aspect-ratio:1/1;max-height:600px;width:100%;margin-inline:auto}
+.ph{position:absolute;opacity:0;animation:drop .95s var(--spring) forwards;animation-delay:var(--d)}
+.ph img{width:100%;height:100%;object-fit:cover;border:var(--line);border-radius:var(--r);box-shadow:8px 8px 0 var(--choc);
+ rotate:var(--rot);translate:calc(var(--mx,0)*var(--k)*1px) calc(var(--my,0)*var(--k)*1px);transition:translate .5s var(--out)}
+@keyframes drop{from{opacity:0;transform:translateY(-60px) scale(.86)}35%{opacity:1}to{opacity:1;transform:none}}
+.ph.a{inset:4% 22% 14% 6%;--rot:-3deg;--k:10;--d:.25s}
+.ph.b{width:40%;aspect-ratio:4/5;right:0;top:0;--rot:4deg;--k:22;--d:.45s}
+.ph.c{width:38%;aspect-ratio:1;right:4%;bottom:0;--rot:-5deg;--k:16;--d:.6s}
+.sticker{position:absolute;left:-2%;bottom:2%;width:150px;aspect-ratio:1;opacity:0;animation:drop .9s var(--spring) .85s forwards;z-index:3}
+.sticker .disc{position:absolute;inset:0;border-radius:50%;background:var(--berry);border:var(--line);box-shadow:5px 5px 0 var(--choc)}
+.sticker svg{position:absolute;inset:0;animation:spin 16s linear infinite}
+.sticker text{font:800 13.5px Nunito,sans-serif;fill:#fff;letter-spacing:.06em}
+.sticker b{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:400 22px/1 "Lilita One",sans-serif;color:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ticker */
+.ticker{background:var(--berry);color:#fff;border-bottom:var(--line);overflow:hidden;white-space:nowrap;display:flex}
+.ticker div{flex:none;padding:13px 0;font:400 23px "Lilita One",sans-serif;animation:roll 30s linear infinite}
+.ticker span{margin:0 18px}
+@keyframes roll{to{transform:translateX(-100%)}}
+
+section{padding-block:clamp(56px,8vw,104px)}
+h2{font-size:clamp(34px,4.4vw,56px);margin-bottom:14px}
+.lede{max-width:34em;font-size:18px;margin-bottom:40px}
+.reveal .ln>span{animation:none}
+.reveal.on .ln>span{animation:up .9s var(--out) forwards}
+
+/* treat switcher */
+.picker{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tab{min-height:44px;padding:0 18px;border:var(--line);border-radius:var(--r);background:#fff;font-weight:800;cursor:pointer;transition:background .2s,transform .18s var(--out)}
+.tab:hover{transform:translateY(-2px)}
+.tab[aria-selected="true"]{background:var(--choc);color:#fff}
+.panes{position:relative;min-height:230px}
+.pane{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(18px);transition:opacity .35s var(--out),transform .5s var(--out);pointer-events:none}
+.pane.on{opacity:1;transform:none;pointer-events:auto;transition-delay:.12s}
+.pane h3{font-size:38px;margin-bottom:10px}
+.pane p{font-size:18px;max-width:28em;margin-bottom:16px}
+.pane ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.pane li{background:var(--sun);border:2px solid var(--choc);border-radius:var(--r);padding:4px 12px;font-size:14px;font-weight:800}
+.stage{position:relative;aspect-ratio:5/4;border:var(--line);border-radius:var(--r);box-shadow:10px 10px 0 var(--choc);overflow:hidden;background:var(--sun)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:circle(0% at 85% 85%);transition:clip-path .8s var(--out)}
+.stage img.on{clip-path:circle(150% at 85% 85%);z-index:2}
+.stage img.was{clip-path:circle(150% at 85% 85%);z-index:1;transition:none}
+
+/* statement band */
+.band{background:var(--choc);color:var(--milk)}
+.band .in{display:flex;align-items:center;justify-content:space-between;gap:24px 48px;flex-wrap:wrap}
+.band h2{color:var(--sun);margin:0;max-width:16em}
+.band .btn{border-color:var(--sun);box-shadow:5px 5px 0 var(--sun)}
+.band .btn:hover{box-shadow:7px 7px 0 var(--sun)}
+.band .btn:active{box-shadow:0 0 0 var(--sun)}
+
+/* kits */
+.kits{background:var(--sun);border-block:var(--line)}
+.kits .in{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.frame{border:var(--line);border-radius:var(--r);overflow:hidden;box-shadow:12px 12px 0 var(--choc);rotate:var(--tilt,-4deg);will-change:rotate}
+.frame img{aspect-ratio:1;object-fit:cover;width:100%;transition:scale .8s var(--out)}
+.frame:hover img{scale:1.05}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
-.tags span{background:#fff;color:var(--choc);font-weight:800;border-radius:999px;padding:8px 16px;border:3px solid var(--choc)}
-.pups .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.pups img{border-radius:50% 50% 32px 32px;border:3px solid var(--choc);aspect-ratio:1;object-fit:cover;width:100%;background:var(--mint)}
-.badge{display:inline-block;background:var(--mint);border:3px solid var(--choc);border-radius:999px;padding:6px 16px;font-weight:800;margin-bottom:16px}
-.visit{background:var(--choc);color:var(--cream)}
+.tags span{background:#fff;font-weight:800;border-radius:var(--r);padding:6px 14px;border:2px solid var(--choc)}
+
+/* pups */
+.pups .in{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.pups figure{position:relative}
+.pups img{border-radius:50% 50% var(--r) var(--r);border:var(--line);aspect-ratio:1;object-fit:cover;width:100%;box-shadow:10px 10px 0 var(--berry)}
+.badge{display:inline-block;background:var(--berry);color:#fff;border:var(--line);border-radius:var(--r);padding:4px 14px;font-weight:800;margin-bottom:16px;transform-origin:20% 100%}
+.pups .in:hover .badge{animation:wag .6s var(--out)}
+@keyframes wag{25%{rotate:-6deg}50%{rotate:5deg}75%{rotate:-2deg}}
+
+/* visit */
+.visit{background:var(--choc);color:var(--milk)}
 .visit h2{color:var(--sun)}
-.visit .in{display:grid;grid-template-columns:1fr 1.25fr;gap:44px}
-.rows div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid rgba(255,250,240,.2)}
+.visit .in{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+.rows div{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid rgba(255,252,235,.2)}
 .rows dt{font-weight:800;color:var(--sun)}
 .rows dd{text-align:right}
-.map{width:100%;height:100%;min-height:360px;border:3px solid var(--sun);border-radius:26px}
-.visit .btn{background:var(--sun);color:var(--choc);border-color:var(--sun);margin-top:26px}
-footer{background:var(--choc);color:#d8c7bd;font-size:14px;text-align:center;padding:26px 16px 96px;border-top:1px solid rgba(255,255,255,.12)}
+.visit .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.visit .btn{border-color:var(--sun);box-shadow:5px 5px 0 var(--sun)}
+.visit .btn:hover{box-shadow:7px 7px 0 var(--sun)}
+.visit .btn:active{box-shadow:0 0 0 var(--sun)}
+.map{width:100%;height:100%;min-height:380px;border:3px solid var(--sun);border-radius:var(--r)}
+footer{background:var(--choc);color:#D9C9BF;font-size:14px;padding:28px 0 100px;border-top:1px solid rgba(255,255,255,.12)}
+footer .in{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
 .callbar{display:none}
+
 @media(max-width:900px){
  nav ul{display:none}nav .btn{margin-left:auto}
- .hero .in,.kits .in,.pups .in,.visit .in{grid-template-columns:minmax(0,1fr)}
- .hero .copy{padding-block:30px 40px}.hero .pic{order:-1;height:300px;margin-inline:calc(-1*max(5vw,16px))}
- .menu{grid-template-columns:repeat(2,minmax(0,1fr))}
- .kits .frame{transform:none}
- .callbar{display:flex;position:fixed;inset:auto 12px 12px;z-index:10;justify-content:center;box-shadow:4px 4px 0 var(--choc)}
+ nav{height:62px}.logo{font-size:22px;white-space:nowrap}.logo small{display:none}nav .btn{min-height:40px;padding:0 14px;font-size:14px;white-space:nowrap}
+ .hero .in,.picker,.kits .in,.pups .in,.visit .in{grid-template-columns:minmax(0,1fr)}
+ .hero .in{padding-block:28px 48px;gap:28px;min-height:0}
+ .collage{order:-1;max-width:460px;aspect-ratio:1.15/1}
+ .sticker{width:112px}
+ .sticker text{font-size:12.5px}
+ .sticker b{font-size:17px}
+ .picker .stage{order:-1}
+ .panes{min-height:250px}
+ .frame{rotate:-2deg}
+ .callbar{display:flex;position:fixed;inset:auto 12px 14px;z-index:30}
 }
-@media(max-width:520px){.menu{grid-template-columns:minmax(0,1fr)}.hero h1 span{-webkit-text-stroke:2px var(--choc)}}
-@media(prefers-reduced-motion:reduce){.ticker div{animation:none}.btn{transition:none}}
+@media(max-width:480px){main .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .ln>span,.ph,.sticker,.rise{opacity:1!important;transform:none!important}
+}
 </style>
 </head>
 <body>
 <div class="note">Website concept made for Bordentown Creamery. A free preview, not the official site.</div>
 <header class="g"><nav class="in">
- <a class="logo" href="#">Bordentown Creamery<small>680 Route 206 · Bordentown NJ</small></a>
- <ul><li><a href="#menu">Menu</a></li><li><a href="#kits">Sundae kits</a></li><li><a href="#pups">Pup cups</a></li><li><a href="#visit">Visit</a></li></ul>
- <a class="btn" href="tel:+16092337600">Call</a>
+ <a class="logo" href="./">Bordentown Creamery<small>680 Route 206 · Bordentown, NJ</small></a>
+ <ul><li><a href="#treats">Treats</a></li><li><a href="#kits">Sundae kits</a></li><li><a href="#pups">Pup cups</a></li><li><a href="#visit">Visit</a></li></ul>
+ <a class="btn choc" href="tel:+16092337600">Call the shop</a>
 </nav></header>
 
 <main>
 <section class="hero g" style="padding-block:0"><div class="in">
- <div class="copy">
-  <h1>Scoops worth <span>the drive.</span></h1>
-  <p>Cones, sundaes and thick shakes on Route 206. Bring the kids, the team, and the dog.</p>
-  <div class="cta"><a class="btn pink" href="#visit">Plan your visit</a><a class="btn line" href="https://www.instagram.com/bordentowncreamery/" target="_blank" rel="noopener">Today's flavors on Instagram</a></div>
-  <div class="proof"><div><b>4.6★</b>562 Google reviews</div><div><b>13.5K</b>Instagram followers</div></div>
+ <div>
+  <h1><span class="ln"><span style="--i:0">Ice cream, sundaes</span></span><span class="ln"><span style="--i:1">and shakes on Route 206</span></span><span class="ln"><span style="--i:2">in Bordentown</span></span></h1>
+  <p class="rise" style="--d:.45s">Cones, hot fudge sundaes, thick shakes and take-home sundae kits. Bring the kids, the team and the dog.</p>
+  <div class="cta rise" style="--d:.55s"><a class="btn" href="#visit">Plan your visit</a><a class="btn sun" href="https://www.instagram.com/bordentowncreamery/" target="_blank" rel="noopener">Today's flavors on Instagram</a></div>
+  <div class="proof rise" style="--d:.65s"><div><b>4.6 ★</b>562 Google reviews</div><div><b>Seasonal</b>hours posted on Instagram</div></div>
  </div>
- <div class="pic"><img src="https://images.unsplash.com/photo-1718810125230-e8e2271354f5?auto=format&fit=crop&w=1400&q=75" alt="A hand holding a sprinkle-covered ice cream cone against a yellow wall"></div>
+ <div class="collage" id="collage">
+  <div class="ph a"><img src="https://images.unsplash.com/photo-1718810125230-e8e2271354f5?auto=format&fit=crop&w=1100&q=75" alt="A hand holding a sprinkle-covered cone against a yellow wall"></div>
+  <div class="ph b"><img src="https://images.unsplash.com/photo-1579954115567-dff2eeb6fdeb?auto=format&fit=crop&w=600&q=70" alt="A sundae in a glass with a cherry on top"></div>
+  <div class="ph c"><img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=600&q=70" alt="A strawberry milkshake in a tall glass"></div>
+  <a class="sticker" href="#pups" aria-label="Pup cups for dogs">
+   <span class="disc"></span>
+   <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="ring" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#ring">Pup cups for the dog • Dogs welcome •</textPath></text></svg>
+   <b>Pup<br>cups</b>
+  </a>
+ </div>
 </div></section>
 
-<div class="ticker" aria-hidden="true"><div>Cones ✦ Sundaes ✦ Shakes ✦ Family sundae kits ✦ Pup cups ✦ Seasonal flavors ✦ Cones ✦ Sundaes ✦ Shakes ✦ Family sundae kits ✦ Pup cups ✦ Seasonal flavors ✦&nbsp;</div></div>
+<div class="ticker" aria-hidden="true"><div><span>Cones</span>•<span>Sundaes</span>•<span>Shakes</span>•<span>Family sundae kits</span>•<span>Pup cups</span>•<span>Seasonal flavors</span>•</div><div><span>Cones</span>•<span>Sundaes</span>•<span>Shakes</span>•<span>Family sundae kits</span>•<span>Pup cups</span>•<span>Seasonal flavors</span>•</div></div>
 
-<section id="menu" class="g"><div class="in">
- <h2>What's in the case</h2>
- <p class="lede">The lineup changes with the seasons. Instagram has the day's flavors before you head over.</p>
- <div class="menu">
-  <div class="item"><img loading="lazy" src="https://images.unsplash.com/photo-1629385697093-57be2cc97fa6?auto=format&fit=crop&w=700&q=70" alt="Three scoops in a waffle cone with sprinkles"><div><h3>Cones &amp; cups</h3><p>The classics you grew up on, plus rotating specials.</p></div></div>
-  <div class="item"><img loading="lazy" src="https://images.unsplash.com/photo-1579954115567-dff2eeb6fdeb?auto=format&fit=crop&w=700&q=70" alt="A sundae in a glass with a cherry on top"><div><h3>Sundaes</h3><p>Hot fudge, whipped cream, sprinkles, cherry. Build your own.</p></div></div>
-  <div class="item"><img loading="lazy" src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=70" alt="A strawberry milkshake in a tall glass"><div><h3>Shakes</h3><p>Hand-spun and thick enough to need a spoon.</p></div></div>
-  <div class="item"><img loading="lazy" src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=700&q=70" alt="Tubs of colorful ice cream in a display case"><div><h3>Seasonal flavors</h3><p>Limited runs you'll only find here. Gone when they're gone.</p></div></div>
+<section id="treats" class="g"><div class="in picker">
+ <div>
+  <h2 class="reveal"><span class="ln"><span>Pick your treat</span></span></h2>
+  <p class="lede" style="margin-bottom:28px">The case changes with the seasons. Here's what's always worth the stop.</p>
+  <div class="tabs" role="tablist" aria-label="Treats">
+   <button class="tab" role="tab" aria-selected="true" data-i="0">Cones &amp; cups</button>
+   <button class="tab" role="tab" aria-selected="false" data-i="1">Sundaes</button>
+   <button class="tab" role="tab" aria-selected="false" data-i="2">Shakes</button>
+   <button class="tab" role="tab" aria-selected="false" data-i="3">Seasonal</button>
+  </div>
+  <div class="panes">
+   <div class="pane on" role="tabpanel"><h3>Cones &amp; cups</h3><p>The classics you grew up on, scooped into a waffle cone, sugar cone or cup. Add sprinkles. You know you want to.</p><ul><li>Waffle cones</li><li>Sugar cones</li><li>Cups</li></ul></div>
+   <div class="pane" role="tabpanel"><h3>Sundaes</h3><p>Hot fudge, whipped cream, sprinkles and a cherry on top. Build your own or go with a house favorite.</p><ul><li>Hot fudge</li><li>Build your own</li></ul></div>
+   <div class="pane" role="tabpanel"><h3>Shakes</h3><p>Hand-spun and thick enough to need a spoon before the straw works.</p><ul><li>Any flavor in the case</li></ul></div>
+   <div class="pane" role="tabpanel"><h3>Seasonal flavors</h3><p>Limited runs you'll only find here, and gone when they're gone. Instagram gets them first.</p><ul><li>Changes often</li><li>Check Instagram</li></ul></div>
+  </div>
  </div>
+ <div class="stage" id="stage">
+  <img class="on" src="https://images.unsplash.com/photo-1629385697093-57be2cc97fa6?auto=format&fit=crop&w=1000&q=72" alt="Three scoops in a waffle cone with sprinkles">
+  <img src="https://images.unsplash.com/photo-1579954115567-dff2eeb6fdeb?auto=format&fit=crop&w=1000&q=72" alt="A sundae in a glass with a cherry on top">
+  <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=1000&q=72" alt="A strawberry milkshake in a tall glass">
+  <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=1000&q=72" alt="Tubs of colorful ice cream in a display case">
+ </div>
+</div></section>
+
+<section class="band g"><div class="in">
+ <h2 class="reveal"><span class="ln"><span>Hours change with the season. Today's flavors go up on Instagram first.</span></span></h2>
+ <a class="btn" href="https://www.instagram.com/bordentowncreamery/" target="_blank" rel="noopener">See today on Instagram</a>
 </div></section>
 
 <section id="kits" class="kits g"><div class="in">
  <div>
-  <h2>Feeding a crowd?</h2>
+  <h2 class="reveal"><span class="ln"><span>Feeding a crowd?</span></span></h2>
   <p class="lede">Take home a family sundae kit: ice cream and all the toppings, packed and ready when you pull in.</p>
   <div class="tags"><span>Birthdays</span><span>Team parties</span><span>Sleepovers</span><span>Office treats</span></div>
   <a class="btn" href="tel:+16092337600">Call to order · (609) 233-7600</a>
  </div>
- <div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1705103654884-cbd03d95761a?auto=format&fit=crop&w=900&q=70" alt="An ice cream cone on a pink background"></div>
+ <div class="frame" id="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1705103654884-cbd03d95761a?auto=format&fit=crop&w=900&q=70" alt="An ice cream cone on a pink background"></div>
 </div></section>
 
 <section id="pups" class="pups g"><div class="in">
- <img loading="lazy" src="https://images.unsplash.com/photo-1551290464-66719418ca54?auto=format&fit=crop&w=900&q=70" alt="A terrier puppy licking a pink ice cream cone">
+ <figure><img loading="lazy" src="https://images.unsplash.com/photo-1551290464-66719418ca54?auto=format&fit=crop&w=900&q=70" alt="A terrier puppy licking a pink ice cream cone"></figure>
  <div>
   <span class="badge">Dogs welcome</span>
-  <h2>Nobody gets left in the car.</h2>
-  <p class="lede">Order a pup cup so the four-legged regulars get a treat too.</p>
+  <h2 class="reveal"><span class="ln"><span>Nobody gets left in the car.</span></span></h2>
+  <p class="lede" style="margin-bottom:28px">Order a pup cup so the four-legged regulars get a treat too.</p>
+  <a class="btn choc" href="#visit">Bring them by</a>
  </div>
 </div></section>
 
 <section id="visit" class="visit g"><div class="in">
  <div>
-  <h2>Come get a cone</h2>
+  <h2 class="reveal"><span class="ln"><span>Come get a cone</span></span></h2>
   <dl class="rows">
    <div><dt>Address</dt><dd>680 US-206<br>Bordentown, NJ 08505</dd></div>
    <div><dt>Phone</dt><dd><a href="tel:+16092337600">(609) 233-7600</a></dd></div>
    <div><dt>Email</dt><dd><a href="mailto:bordentowncreamery@gmail.com">bordentowncreamery@gmail.com</a></dd></div>
    <div><dt>Hours</dt><dd>Seasonal. Check Instagram for today.</dd></div>
   </dl>
-  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bordentown+Creamery+680+US-206+Bordentown+NJ" target="_blank" rel="noopener">Get directions</a>
+  <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bordentown+Creamery+680+US-206+Bordentown+NJ" target="_blank" rel="noopener">Get directions</a><a class="btn sun" href="tel:+16092337600">Call the shop</a></div>
  </div>
  <iframe class="map" loading="lazy" title="Map to Bordentown Creamery" src="https://www.google.com/maps?q=680+US-206,+Bordentown,+NJ+08505&output=embed"></iframe>
 </div></section>
 </main>
-<footer>© 2026 Bordentown Creamery · <a href="https://www.instagram.com/bordentowncreamery/">@bordentowncreamery</a><br>Design concept, not the official website. Stock photos from Unsplash stand in for your own.</footer>
-<a class="btn pink callbar" href="tel:+16092337600">Tap to call (609) 233-7600</a>
+<footer class="g"><div class="in"><span>© 2026 Bordentown Creamery · 680 US-206, Bordentown NJ · <a href="https://www.instagram.com/bordentowncreamery/">@bordentowncreamery</a></span><span>Design concept, not the official website. Stock photos stand in for your own.</span></div></footer>
+<a class="btn callbar" href="tel:+16092337600">Tap to call (609) 233-7600</a>
+
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+ // headings slide up out of their mask when they reach the screen
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+ // collage follows the pointer a little
+ var col=document.getElementById('collage');
+ if(!reduce&&matchMedia('(pointer:fine)').matches){
+  col.closest('.hero').addEventListener('pointermove',function(e){
+   var r=col.getBoundingClientRect();
+   col.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5).toFixed(3));
+   col.style.setProperty('--my',((e.clientY-r.top)/r.height-.5).toFixed(3));
+  });
+ }
+
+ // treat switcher: circle wipe on the photo, slide on the text
+ var tabs=[].slice.call(document.querySelectorAll('.tab')),panes=document.querySelectorAll('.pane'),imgs=document.querySelectorAll('#stage img'),cur=0;
+ function show(i){
+  if(i===cur)return;
+  imgs.forEach(function(im){im.classList.remove('was')});
+  imgs[cur].classList.remove('on');imgs[cur].classList.add('was');
+  void imgs[i].offsetWidth;imgs[i].classList.add('on');
+  panes[cur].classList.remove('on');panes[i].classList.add('on');
+  tabs[cur].setAttribute('aria-selected','false');tabs[i].setAttribute('aria-selected','true');
+  cur=i;
+ }
+ tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){show(i)});
+  t.addEventListener('keydown',function(e){
+   var n=e.key==='ArrowRight'?(i+1)%tabs.length:e.key==='ArrowLeft'?(i+tabs.length-1)%tabs.length:-1;
+   if(n>-1){tabs[n].focus();show(n)}
+  });
+ });
+
+ // kit photo straightens as you scroll past it
+ var frame=document.getElementById('frame');
+ if(!reduce){
+  var tick=false;
+  addEventListener('scroll',function(){
+   if(tick)return;tick=true;
+   requestAnimationFrame(function(){
+    var r=frame.getBoundingClientRect(),vh=innerHeight;
+    var p=Math.max(0,Math.min(1,(vh-r.top)/(vh+r.height)));
+    frame.style.setProperty('--tilt',(-7+p*10).toFixed(2)+'deg');
+    tick=false;
+   });
+  },{passive:true});
+ }
+})();
+</script>
 </body>
 </html>
