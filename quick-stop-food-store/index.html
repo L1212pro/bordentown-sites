@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quick-Stop Food Store | Deli and groceries on Route 130, Bordentown NJ (concept)</title>
+<meta name="description" content="Quick-Stop Food Store, 305 US-130, Bordentown NJ. Deli subs, pork roll egg and cheese, cold drinks, candy and groceries. Open every day 6 AM to 10 PM. (609) 298-8899.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ConvenienceStore","name":"Quick-Stop Food Store","telephone":"+1-609-298-8899","address":{"@type":"PostalAddress","streetAddress":"305 US-130","addressLocality":"Bordentown","addressRegion":"NJ","postalCode":"08505"},"openingHours":"Mo-Su 06:00-22:00"}</script>
+<style>
+:root{
+ --deli:#2F6B3A;--mustard:#E8B100;--mus-dk:#D09E00;--ink:#1B1B1B;
+ --ground:#F8F7F2;--line:#E3E1D8;--muted:#66655E;--ondark:#D7E6D9;
+ --r:6px;--out:cubic-bezier(.16,1,.3,1);--ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:76px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:400 17px/1.6 Rubik,system-ui,sans-serif;color:var(--ink);background:var(--ground);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:0;text-wrap:balance}
+:focus-visible{outline:2px solid var(--mustard);outline-offset:3px}
+.g{padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.note{background:var(--ink);color:#cfcfc8;font-size:13px;text-align:center;padding:7px 16px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:var(--r);background:var(--mustard);color:var(--ink);font:600 16px Rubik,sans-serif;text-decoration:none;border:1.5px solid var(--mustard);transition:background-color .22s var(--ease),border-color .22s var(--ease),color .22s var(--ease),transform .15s var(--ease)}
+.btn:hover{background:var(--mus-dk);border-color:var(--mus-dk)}
+.btn:active{transform:scale(.97)}
+.btn.wline{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.wline:hover{background:#fff;color:var(--deli);border-color:#fff}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:28px;height:70px}
+.logo{text-decoration:none;line-height:1.1}
+.logo b{display:block;font:400 22px "Alfa Slab One",serif;color:var(--deli);white-space:nowrap}
+.logo small{display:block;font-size:13px;color:var(--muted)}
+nav ul{display:flex;gap:26px;list-style:none;margin-left:auto;font-weight:500}
+nav ul a{text-decoration:none;transition:color .2s}
+nav ul a:hover{color:var(--deli)}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+.narrow{display:none}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--deli);color:#fff;min-height:min(620px,calc(100svh - 104px))}
+.hero .copy{padding:clamp(44px,6vw,88px) clamp(24px,4vw,64px) clamp(44px,6vw,80px) max(5vw,16px,calc((100vw - 1180px) / 2));display:flex;flex-direction:column;justify-content:center}
+.pill{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:var(--mustard);color:var(--ink);font-weight:600;font-size:14px;padding:5px 12px;border-radius:999px;margin-bottom:20px}
+.pill.closed{background:#fff}
+.hero h1{font-size:clamp(38px,4.6vw,60px);margin-bottom:18px}
+.hero p{font-size:19px;color:var(--ondark);max-width:28em;margin-bottom:30px}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:settle 2.2s var(--out) forwards}
+@keyframes settle{to{transform:none}}
+.rise{opacity:0;transform:translateY(14px);animation:rise .8s var(--out) forwards;animation-delay:var(--d,.3s)}
+@keyframes rise{to{opacity:1;transform:none}}
+.stars{margin-top:28px;font-size:15px;color:var(--ondark)}
+.stars strong{color:var(--mustard);font-size:17px}
+
+section.c{padding-block:clamp(60px,8.5vw,112px)}
+h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:14px}
+.lede{max-width:34em;font-size:18px;color:#3d3c37;margin-bottom:36px;text-wrap:pretty}
+
+/* switcher */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tabs button{appearance:none;font:600 16px Rubik,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:var(--r);min-height:48px;padding:0 18px;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease)}
+.tabs button small{display:block;font-weight:400;font-size:12px;color:var(--muted);line-height:1}
+.tabs button[aria-selected=true]{background:var(--deli);border-color:var(--deli);color:#fff}
+.tabs button[aria-selected=true] small{color:var(--ondark)}
+.panel{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(14px,2vw,20px)}
+.panel .ph{position:relative;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;background:#e7e5dc}
+.panel .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .26s var(--ease)}
+.panel .ph img.on{opacity:1}
+.panel h3{font-size:clamp(24px,2.4vw,32px);margin-bottom:12px;color:var(--deli)}
+.panel p{color:#3d3c37;margin-bottom:16px}
+.panel ul{list-style:none;margin-bottom:20px}
+.panel li{padding:9px 0;border-top:1px solid var(--line);display:flex;gap:10px}
+.panel li::before{content:"";flex:none;width:8px;height:8px;margin-top:.55em;border-radius:2px;background:var(--mustard)}
+.txt.fade{animation:fade .26s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+
+/* since */
+.since{background:var(--deli);color:#fff}
+.since .in{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.since .yr{font:400 clamp(72px,11vw,150px)/.9 "Alfa Slab One",serif;color:var(--mustard)}
+.since p.big{font-size:clamp(20px,2vw,26px);line-height:1.45;max-width:30em}
+.since p.small{color:var(--ondark);margin-top:12px;font-size:15px}
+
+/* visit */
+.visit .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.visit .phone{display:inline-block;font:400 clamp(30px,3vw,40px) "Alfa Slab One",serif;color:var(--deli);text-decoration:none;margin:6px 0 10px}
+.visit address{font-style:normal;font-size:19px;margin-bottom:18px}
+.big-hours{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin-bottom:24px}
+.big-hours b{display:block;font:400 30px "Alfa Slab One",serif;margin-bottom:2px}
+.big-hours span{color:var(--muted)}
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.3;background:#e7e5dc}
+.map iframe{width:100%;height:100%;border:0}
+
+footer{background:var(--ink);color:#cfcfc8;font-size:14px;padding-block:36px 96px}
+footer .in{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap}
+footer b{font:400 20px "Alfa Slab One",serif;color:#fff;display:block;margin-bottom:4px}
+.callbar{display:none}
+
+@media(max-width:900px){
+ nav ul{display:none}
+ .logo small{display:none}
+ .logo b{font-size:19px}
+ nav .btn{margin-left:auto}
+ .wide{display:none}.narrow{display:inline}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero .ph{order:-1;aspect-ratio:16/10}
+ .hero .copy{padding:30px max(5vw,16px) 40px}
+ .hero h1{font-size:clamp(32px,8.6vw,44px)}
+ .hero p{font-size:17px}
+ .panel,.visit .in{grid-template-columns:1fr}
+ .since .in{grid-template-columns:1fr;gap:10px}
+ .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+}
+@media(prefers-reduced-motion:reduce){
+ .rise{animation:none;opacity:1;transform:none}
+ .hero .ph img{animation:none;transform:none}
+ .panel .ph img{transition:none}
+ .txt.fade{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="note">Website concept for Quick-Stop Food Store. Not the official site yet.</div>
+<header class="g"><nav class="in">
+ <a class="logo" href="#top"><b>Quick-Stop Food Store</b><small>Deli and groceries · Route 130</small></a>
+ <ul><li><a href="#grab">The deli</a></li><li><a href="#visit">Hours &amp; directions</a></li></ul>
+ <a class="btn" href="tel:+16092988899"><span class="wide">Call (609) 298-8899</span><span class="narrow">Call</span></a>
+</nav></header>
+
+<main id="top">
+<section class="hero">
+ <div class="copy">
+  <span class="pill rise" id="pill" style="--d:.1s">Open every day, 6 AM to 10 PM</span>
+  <h1 class="rise" style="--d:.2s">Deli subs, breakfast sandwiches and groceries on Route 130</h1>
+  <p class="rise" style="--d:.35s">Grab a pork roll, egg and cheese on the way to work, a sub for lunch, or the milk you forgot on the way home. Bordentown's corner store, every day from 6 AM.</p>
+  <div class="cta rise" style="--d:.5s"><a class="btn" href="tel:+16092988899">Call ahead (609) 298-8899</a><a class="btn wline" href="https://www.google.com/maps/dir/?api=1&destination=Quick-Stop+Food+Store+305+US-130+Bordentown+NJ+08505">Get directions</a></div>
+  <p class="stars rise" style="--d:.6s"><strong>4.7</strong> on Google from 19 reviews</p>
+ </div>
+ <div class="ph"><img src="https://images.unsplash.com/photo-1554433607-66b5efe9d304?w=1400&q=75&auto=format&fit=crop" alt="Deli subs with meat, lettuce and tomato on a dark plate" fetchpriority="high"></div>
+</section>
+
+<section class="c g" id="grab"><div class="in">
+ <h2>What to grab right now</h2>
+ <p class="lede">The page picks the tab for the time of day in Bordentown. Tap another to see the rest.</p>
+ <div class="tabs" role="tablist" aria-label="Time of day" id="tabs">
+  <button role="tab" id="t-am" aria-selected="true" aria-controls="pnl" data-k="am">Morning<small>6–11 AM</small></button>
+  <button role="tab" id="t-lunch" aria-selected="false" aria-controls="pnl" tabindex="-1" data-k="lunch">Lunch<small>11 AM–4 PM</small></button>
+  <button role="tab" id="t-pm" aria-selected="false" aria-controls="pnl" tabindex="-1" data-k="pm">Evening<small>4–10 PM</small></button>
+ </div>
+ <div class="panel" id="pnl" role="tabpanel" aria-labelledby="t-am">
+  <div class="ph">
+   <img class="on" data-k="am" src="https://images.unsplash.com/photo-1608847570180-1df280af3b59?w=1000&q=70&auto=format&fit=crop" alt="">
+   <img data-k="lunch" src="https://images.unsplash.com/photo-1481070414801-51fd732d7184?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+   <img data-k="pm" src="https://images.unsplash.com/photo-1657114773859-dc80f9765845?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+  </div>
+  <div class="txt" id="txt">
+   <h3 id="ph">Pork roll, egg and cheese</h3>
+   <p id="pp">The Jersey breakfast from the deli counter. A reviewer's go-to, and the store opens at 6 AM.</p>
+   <ul id="pl"><li>Breakfast sandwiches from the deli</li><li>Cold drinks from the cooler</li></ul>
+   <a class="btn" href="tel:+16092988899" id="pb">Call ahead for breakfast</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="c since g"><div class="in">
+ <div class="yr">1995</div>
+ <div>
+  <p class="big">One regular has been coming here since around 1995. Reviewers keep saying the same things: friendly people, a deli that makes great subs, and everything you need in one quick stop.</p>
+  <p class="small">From Quick-Stop's Google reviews.</p>
+ </div>
+</div></section>
+
+<section class="c visit g" id="visit"><div class="in">
+ <div>
+  <h2>On Route 130</h2>
+  <a class="phone" href="tel:+16092988899">(609) 298-8899</a>
+  <address>305 US-130, Bordentown, NJ 08505</address>
+  <div class="big-hours"><b>6 AM – 10 PM</b><span>Every day of the week</span></div>
+  <div class="cta"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Quick-Stop+Food+Store+305+US-130+Bordentown+NJ+08505">Get directions</a><a class="btn line" href="tel:+16092988899">Call the store</a></div>
+ </div>
+ <div class="map"><iframe title="Map to Quick-Stop Food Store, 305 US-130, Bordentown NJ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Quick-Stop+Food+Store,+305+US-130,+Bordentown,+NJ+08505&output=embed"></iframe></div>
+</div></section>
+</main>
+
+<footer class="g"><div class="in">
+ <div><b>Quick-Stop Food Store</b>305 US-130, Bordentown, NJ · (609) 298-8899 · Open daily 6 AM–10 PM</div>
+ <div>Website concept by Liev Grushin. Photos from Unsplash: stock photos stand in for your own.</div>
+</div></footer>
+<a class="btn callbar" href="tel:+16092988899">Call (609) 298-8899</a>
+
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var D={
+  am:['Pork roll, egg and cheese','The Jersey breakfast from the deli counter. A reviewer's go-to, and the store opens at 6 AM.',['Breakfast sandwiches from the deli','Cold drinks from the cooler'],'Call ahead for breakfast'],
+  lunch:['Subs from the deli','Reviewers rave about the deli subs: not too big, not too small, from the deli counter.',['Deli subs','A great selection of cold drinks'],'Call ahead for lunch'],
+  pm:['The quick stop on the way home','A mini grocery for whatever you forgot, plus cold drinks and a candy selection reviewers love. Open until 10 PM.',['Mini grocery basics','Cold drinks','Candy'],'Call the store']
+ };
+ var tabs=[].slice.call(document.querySelectorAll('#tabs [role=tab]')),imgs=[].slice.call(document.querySelectorAll('.panel .ph img')),txt=document.getElementById('txt'),pnl=document.getElementById('pnl');
+ function pick(b,focus,quiet){var k=b.dataset.k,d=D[k];tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1});
+  imgs.forEach(function(im){im.classList.toggle('on',im.dataset.k===k)});
+  document.getElementById('ph').textContent=d[0];document.getElementById('pp').textContent=d[1];
+  document.getElementById('pl').innerHTML=d[2].map(function(s){return '<li>'+s+'</li>'}).join('');document.getElementById('pb').textContent=d[3];
+  pnl.setAttribute('aria-labelledby',b.id);
+  if(!reduce&&!quiet){txt.classList.remove('fade');void txt.offsetWidth;txt.classList.add('fade')}
+  if(focus)b.focus()}
+ tabs.forEach(function(b,i){b.addEventListener('click',function(){pick(b)});b.addEventListener('keydown',function(e){var s=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(s){e.preventDefault();pick(tabs[(i+s+tabs.length)%tabs.length],true)}})});
+
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ function g(t){return p.find(function(x){return x.type===t}).value}
+ var hr=(+g('hour'))%24+(+g('minute'))/60,open=hr>=6&&hr<22;
+ pick(tabs[hr>=16||hr<6?2:hr>=11?1:0],false,true);
+ var pill=document.getElementById('pill');
+ pill.textContent=open?'Open now until 10 PM':'Closed now · opens at 6 AM';
+ if(!open)pill.classList.add('closed');
+})();
+</script>
+</body>
+</html>
