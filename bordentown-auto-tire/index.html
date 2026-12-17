@@ -4,153 +4,319 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Bordentown Auto &amp; Tire Center | Website concept</title>
+<title>Bordentown Auto &amp; Tire Center | Tires and wheels on Route 130 (concept)</title>
+<meta name="description" content="New and quality used tires, custom wheels, flat repair and balancing at Bordentown Auto & Tire Center, 201 US-130, Bordentown NJ.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
 <style>
-:root{--red:#e10600;--ink:#16181c;--steel:#2a2e35;--paper:#f4f4f2;--line:#d9d9d5}
-*{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font:17px/1.6 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip}
-img{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:.98;text-transform:uppercase}
-.note{background:var(--ink);color:#bfc3ca;font-size:13px;text-align:center;padding:7px 16px}
-.g{padding-inline:max(5vw,16px)}
-.in{max-width:1240px;margin:auto}
-header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;gap:28px;height:68px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;text-transform:uppercase;line-height:1}
-.logo i{width:34px;height:34px;border-radius:50%;border:7px solid var(--ink);box-shadow:inset 0 0 0 4px var(--red)}
-nav ul{display:flex;gap:26px;list-style:none;font-weight:700;margin-left:auto}
-nav ul a{text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--red);color:#fff;font:800 19px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
-.btn:hover{background:#b80500}
-.btn.dark{background:var(--ink)}
-.btn.white{background:#fff;color:var(--ink)}
-.hero{position:relative;color:#fff;background:var(--ink)}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,15,18,.94) 0%,rgba(14,15,18,.78) 45%,rgba(14,15,18,.15) 100%)}
-.hero .in{position:relative;z-index:2;min-height:min(660px,84vh);display:flex;flex-direction:column;justify-content:center;padding-block:70px}
-.hero h1{font-size:clamp(56px,9vw,124px);max-width:9ch}
-.hero h1 em{color:var(--red);font-style:italic}
-.hero p{font-size:20px;max-width:31em;margin:22px 0 30px;color:#e3e5e8}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.stats{position:relative;z-index:2;background:var(--red)}
-.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.stats div{padding:22px 0;color:#fff;border-left:1px solid rgba(255,255,255,.3);padding-left:22px}
-.stats div:first-child{border:0;padding-left:0}
-.stats b{display:block;font:800 40px/1 "Barlow Condensed",sans-serif}
-section{padding-block:clamp(56px,8vw,110px)}
-h2{font-size:clamp(42px,6vw,78px);margin-bottom:14px}
-.lede{max-width:36em;font-size:18px;color:#4a4f57;margin-bottom:44px}
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
-.svc article{background:#fff;display:flex;flex-direction:column}
-.svc img{aspect-ratio:4/3;object-fit:cover;width:100%;filter:saturate(.85)}
-.svc div{padding:20px 22px 26px}
-.svc h3{font-size:30px;margin-bottom:6px}
-.svc p{font-size:15.5px;color:#4a4f57}
-.how{background:var(--ink);color:#fff}
-.how h2{color:#fff}
-.how .lede{color:#aeb3bb}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:s}
-.steps li{list-style:none;border-top:4px solid var(--red);padding-top:20px}
-.steps h3{font-size:34px;margin-bottom:8px}
-.steps p{color:#c6cad0}
-.split{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
-.split img{width:100%;height:100%;object-fit:cover;min-height:380px}
-.fin{background:var(--red);color:#fff;padding:clamp(36px,6vw,80px)}
-.fin h2{color:#fff}
-.fin p{font-size:19px;margin-bottom:30px;max-width:28em}
-.visit .in{display:grid;grid-template-columns:1fr 1.3fr;gap:44px}
-.rows div{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}
-.rows dt{font:800 20px "Barlow Condensed",sans-serif;text-transform:uppercase}
-.rows dd{text-align:right}
-.map{width:100%;min-height:380px;height:100%;border:0;filter:grayscale(.4)}
-.visit .btn{margin-top:28px}
-footer{background:var(--ink);color:#9ba0a8;font-size:14px;text-align:center;padding:28px 16px 100px}
-.callbar{display:none}
-@media(max-width:900px){
- nav ul{display:none}nav .btn{margin-left:auto}
- .stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}
- .stats div:nth-child(3){border:0;padding-left:0}
- .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
- .steps,.split,.visit .in{grid-template-columns:minmax(0,1fr)}
- .hero::before{background:linear-gradient(180deg,rgba(14,15,18,.6),rgba(14,15,18,.92))}
- .callbar{display:flex;position:fixed;inset:auto 0 0;z-index:10;clip-path:none;min-height:58px}
+:root{
+ --steel:#1D2227;--red:#C8102E;--red-h:#A50D26;--chalk:#F3F2EF;
+ --ink:#15171A;--muted:#5B6066;--line:#DEDCD6;
+ --glass:rgba(243,242,239,.7);--glass-h:rgba(255,255,255,.9);
+ --r:4px;--gut:clamp(20px,4vw,48px);--hh:60px;
+ --ease:cubic-bezier(.2,.7,.1,1);--out:cubic-bezier(.16,1,.3,1);
 }
-@media(max-width:520px){.svc{grid-template-columns:minmax(0,1fr)}.logo span{font-size:20px}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:var(--hh)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:400 16.5px/1.6 Archivo,system-ui,sans-serif;font-stretch:100%;color:var(--ink);background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-weight:650;font-stretch:112%;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding-inline:var(--gut)}
+
+.btn{--bg:var(--red);--fg:#fff;--bh:var(--red-h);display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;min-width:min(240px,100%);padding:0 24px;border-radius:var(--r);background:var(--bg);color:var(--fg);font-weight:650;font-size:15px;text-decoration:none;transition:background-color .3s var(--ease),transform .15s var(--ease)}
+.btn:hover{background:var(--bh)}
+.btn:active{transform:scale(.97)}
+.btn.glass{--bg:var(--glass);--fg:var(--ink);--bh:var(--glass-h);-webkit-backdrop-filter:blur(8px) saturate(1.2);backdrop-filter:blur(8px) saturate(1.2)}
+.btn.ink{--bg:var(--ink);--bh:#000}
+.btn svg{width:17px;height:17px;flex:none}
+.row{display:flex;gap:14px 20px;flex-wrap:wrap}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;height:var(--hh);color:var(--ink);transition:transform .5s var(--ease),color .4s var(--ease)}
+.hdr::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.84);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 rgba(0,0,0,.07);opacity:1;transition:opacity .4s var(--ease)}
+.hdr.photo{color:#fff}
+.hdr.photo::before{opacity:0}
+.hdr.hide{transform:translateY(-100%)}
+.bar{position:relative;height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-inline:clamp(16px,2.6vw,40px)}
+.logo{text-decoration:none;line-height:1}
+.logo b{display:block;font-weight:700;font-stretch:118%;font-size:15px;letter-spacing:.16em;text-transform:uppercase}
+.logo small{display:block;font-size:11px;font-weight:500;letter-spacing:.06em;margin-top:5px;opacity:.78}
+.nav{display:flex;gap:2px}
+.nav a,.side a,.menub{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:var(--r);font-size:14.5px;font-weight:600;text-decoration:none;transition:background-color .3s var(--ease)}
+.nav a:hover,.side a:hover,.menub:hover{background:rgba(0,0,0,.06)}
+.photo .nav a:hover,.photo .side a:hover,.photo .menub:hover{background:rgba(255,255,255,.16)}
+.side{justify-self:end;display:flex;gap:2px;align-items:center}
+.side .tel{font-variant-numeric:tabular-nums}
+.menub{display:none;background:rgba(0,0,0,.05)}
+.photo .menub{background:rgba(255,255,255,.16)}
+.drawer{position:fixed;inset:0;z-index:60;visibility:hidden}
+.drawer.open{visibility:visible}
+.veil{position:absolute;inset:0;background:rgba(10,12,14,.35);opacity:0;transition:opacity .4s var(--ease)}
+.open .veil{opacity:1}
+.sheet{position:absolute;inset:0 0 0 auto;width:min(360px,100%);background:#fff;padding:18px 22px 26px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .5s var(--out)}
+.open .sheet{transform:none}
+.sheet .x{align-self:flex-end;width:42px;height:42px;border-radius:var(--r);font-size:26px;line-height:1}
+.sheet nav{display:flex;flex-direction:column;margin-top:8px}
+.sheet nav a{padding:14px 10px;font-size:18px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+.sheet .btn{margin-top:auto;width:100%}
+
+/* photo panels */
+.panel{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;color:#fff;background:var(--steel);isolation:isolate;display:flex;flex-direction:column;align-items:center;text-align:center;padding:calc(var(--hh) + 9vh) var(--gut) 56px}
+.media{position:absolute;inset:-8% 0;z-index:-2;will-change:transform}
+.media img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
+.zoom img{animation:zoom 2.8s var(--out) both}
+@keyframes zoom{from{transform:scale(1.14)}to{transform:none}}
+.scrim{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(9,11,13,.62) 0%,rgba(9,11,13,.22) 34%,rgba(9,11,13,0) 52%),linear-gradient(0deg,rgba(9,11,13,.72) 0%,rgba(9,11,13,.25) 30%,rgba(9,11,13,0) 50%)}
+.panel h1{font-size:clamp(38px,5vw,64px);max-width:16ch}
+.panel h2{font-size:clamp(36px,4.6vw,60px)}
+.panel .sub{font-size:clamp(16px,1.5vw,19px);margin-top:14px;max-width:34em;color:rgba(255,255,255,.92)}
+.panel .row{justify-content:center;margin-top:auto;width:100%}
+#top .scrim{background:radial-gradient(ellipse 60% 45% at 50% 42%,rgba(9,11,13,.5),rgba(9,11,13,0) 70%),linear-gradient(180deg,rgba(9,11,13,.62) 0%,rgba(9,11,13,.3) 34%,rgba(9,11,13,.2) 52%),linear-gradient(0deg,rgba(9,11,13,.75) 0%,rgba(9,11,13,.25) 30%,rgba(9,11,13,0) 50%)}
+.proof{margin-top:18px;font-size:14px;color:rgba(255,255,255,.86);display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center}
+.proof span+span::before{content:"·";margin-right:18px;opacity:.6}
+.concept{font-size:12px;color:rgba(255,255,255,.66);margin-top:16px}
+.cue{position:absolute;left:50%;bottom:14px;width:22px;height:22px;margin-left:-11px;opacity:.8;animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{50%{transform:translateY(6px);opacity:.45}}
+
+.mask{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.mask>span{display:block;transform:translateY(108%);transition:transform 1.1s var(--out);transition-delay:var(--d,0s)}
+.in .mask>span,.mask.in>span{transform:none}
+.lift{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform 1.1s var(--out);transition-delay:var(--d,0s)}
+.in .lift{opacity:1;transform:none}
+
+/* sidewall tool */
+.sec{padding-block:clamp(64px,9vw,120px)}
+.chalk{background:var(--chalk)}
+.sec h2{font-size:clamp(32px,4vw,52px);max-width:18ch}
+.lede{font-size:18px;color:var(--muted);max-width:34em;margin-top:14px}
+.tool{margin-top:48px;background:var(--steel);color:#fff;border-radius:8px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.code{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:.28em .18em;font-stretch:125%;font-weight:700;font-size:clamp(40px,6.4vw,84px);letter-spacing:.01em;line-height:1.15;padding-bottom:18px}
+.code button{padding:0 .04em;border-radius:var(--r);color:rgba(255,255,255,.42);transition:color .35s var(--ease)}
+.code button:hover{color:rgba(255,255,255,.75)}
+.code button[aria-pressed="true"]{color:#fff}
+.code .sep{color:rgba(255,255,255,.3)}
+.marker{position:absolute;left:0;bottom:0;height:5px;width:10px;background:var(--red);border-radius:3px;transition:transform .55s var(--out),width .55s var(--out)}
+.hint{font-size:14px;color:rgba(255,255,255,.62);margin-top:10px}
+.explain{min-height:190px;position:relative}
+.explain div{position:absolute;inset:0;opacity:0;transform:translateY(14px);transition:opacity .3s var(--ease),transform .5s var(--out);pointer-events:none}
+.explain div.on{opacity:1;transform:none;transition-delay:.08s;pointer-events:auto}
+.explain small{display:block;font-size:14px;color:#FF8A9C;font-weight:600;margin-bottom:6px}
+.explain h3{font-size:30px;margin-bottom:10px}
+.explain p{color:rgba(255,255,255,.8);max-width:30em}
+.tool-foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px 28px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding-top:26px}
+.tool-foot p{color:rgba(255,255,255,.82);max-width:36em}
+
+/* visit story */
+.story{background:var(--steel);color:#fff}
+.story .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px)}
+.story .stick{position:sticky;top:calc(var(--hh) + 48px);align-self:start}
+.story .lede{color:rgba(255,255,255,.7)}
+.story .stick img{margin-top:36px;border-radius:8px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;padding:44px 0;border-top:1px solid rgba(255,255,255,.16);opacity:.28;transition:opacity .6s var(--ease)}
+.steps li.lit{opacity:1}
+.steps li::before{content:"0" counter(s);display:block;font-weight:700;font-stretch:125%;font-size:15px;color:#FF8A9C;margin-bottom:12px}
+.steps h3{font-size:clamp(24px,2.4vw,32px);margin-bottom:10px}
+.steps p{color:rgba(255,255,255,.78);max-width:32em;font-size:17px}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(32px,5vw,64px)}
+.rows{margin-top:30px}
+.rows div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.rows dt{font-weight:650;font-stretch:112%}
+.rows dd{text-align:right;color:#33373C}
+.visit .row{margin-top:30px}
+.map{width:100%;height:100%;min-height:400px;border:0;border-radius:8px;filter:grayscale(.35)}
+footer{background:var(--steel);color:rgba(255,255,255,.66);font-size:14px;padding:40px 0 110px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px 28px;flex-wrap:wrap}
+footer b{color:#fff;font-weight:700;font-stretch:118%;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.callbar{display:none}
+
+@media(max-width:900px){
+ .nav,.side .tel{display:none}
+ .menub{display:inline-flex}
+ .tool,.story .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
+ .story .stick{position:static}
+ .steps li{padding:32px 0}
+ .callbar{display:flex;position:fixed;inset:auto 12px 12px;z-index:40;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+ .panel{padding-bottom:112px}
+ .cue{display:none}
+}
+@media(max-width:560px){
+ .bar{grid-template-columns:1fr auto}
+ .panel .row{flex-direction:column;width:100%}
+ .panel .btn{width:100%}
+ .logo b{font-size:13px;letter-spacing:.12em}
+ .explain{min-height:230px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .mask>span,.lift{transform:none!important;opacity:1!important}
+}
 </style>
 </head>
 <body>
-<div class="note">Website concept made for Bordentown Auto &amp; Tire Center. A free preview, not the official site.</div>
-<header class="g"><nav class="in">
- <a class="logo" href="#"><i></i><span>Bordentown Auto &amp; Tire</span></a>
- <ul><li><a href="#services">Services</a></li><li><a href="#how">How it works</a></li><li><a href="#finance">Financing</a></li><li><a href="#visit">Location</a></li></ul>
- <a class="btn" href="tel:+18564265639">Call now</a>
-</nav></header>
-
-<main>
-<section class="hero g" style="padding-block:0">
- <img src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1800&q=72" alt="A technician mounting a tire in a garage">
- <div class="in">
-  <h1>New &amp; used tires. <em>In and out.</em></h1>
-  <p>Fair prices on tires for every vehicle, custom wheels, and quick installs on Route 130. Pull in, and we'll get you back on the road.</p>
-  <div class="cta"><a class="btn" href="tel:+18564265639">Call (856) 426-5639</a><a class="btn white" href="https://www.google.com/maps/search/?api=1&query=Bordentown+Auto+%26+Tire+Center+201+US-130+Bordentown+NJ" target="_blank" rel="noopener">Get directions</a></div>
- </div>
-</section>
-<div class="stats g"><div class="in">
- <div><b>4.6★</b>188 Google reviews</div>
- <div><b>New + used</b>Tires for every budget</div>
- <div><b>Custom</b>Wheels and rims</div>
- <div><b>Financing</b>Available</div>
+<header class="hdr photo" id="hdr"><div class="bar">
+ <a class="logo" href="#top"><b>Bordentown Auto &amp; Tire</b><small>201 Route 130 · Bordentown, NJ</small></a>
+ <nav class="nav" aria-label="Main"><a href="#new">New tires</a><a href="#used">Used tires</a><a href="#wheels">Wheels</a><a href="#visit">Visit</a></nav>
+ <div class="side"><a class="tel" href="tel:+18564265639">(856) 426-5639</a><button class="menub" id="menub" aria-expanded="false" aria-controls="drawer">Menu</button></div>
+</div></header>
+<div class="drawer" id="drawer" aria-hidden="true"><div class="veil" data-close></div><div class="sheet">
+ <button class="x" data-close aria-label="Close menu">×</button>
+ <nav><a href="#new" data-close>New tires</a><a href="#used" data-close>Used tires</a><a href="#wheels" data-close>Custom wheels</a><a href="#flats" data-close>Flats &amp; balancing</a><a href="#sidewall" data-close>Read your tire size</a><a href="#visit" data-close>Visit</a></nav>
+ <a class="btn" href="tel:+18564265639">Call (856) 426-5639</a>
 </div></div>
 
-<section id="services" class="g"><div class="in">
- <h2>What we do</h2>
- <p class="lede">Reviewers keep saying the same three things: quick service, fair prices, and a crew that treats you right.</p>
- <div class="svc">
-  <article><img loading="lazy" src="https://images.unsplash.com/photo-1601411101851-ea0e07766235?auto=format&fit=crop&w=700&q=70" alt="A new tire on an alloy wheel"><div><h3>New tires</h3><p>Major brands in your size, mounted and balanced.</p></div></article>
-  <article><img loading="lazy" src="https://images.unsplash.com/photo-1527266258038-6ae3e089a609?auto=format&fit=crop&w=700&q=70" alt="A stack of used tires"><div><h3>Quality used tires</h3><p>Inspected used tires that save money without cutting corners.</p></div></article>
-  <article><img loading="lazy" src="https://images.unsplash.com/photo-1769021955465-f4aeea1dde99?auto=format&fit=crop&w=700&q=70" alt="A white custom wheel on a car"><div><h3>Custom wheels</h3><p>Rims and wheel packages to change the whole look.</p></div></article>
-  <article><img loading="lazy" src="https://images.unsplash.com/photo-1593699199342-59b40e08f0ac?auto=format&fit=crop&w=700&q=70" alt="An impact wrench on a wheel's lug nuts"><div><h3>Flats &amp; balancing</h3><p>Patches, plugs, rotations and balancing while you wait.</p></div></article>
+<main>
+<section class="panel" id="top" data-theme="photo" data-parallax style="--pos:30% 50%">
+ <div class="media zoom"><img src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=2000&q=75" alt="A technician mounting a tire in a garage"></div><div class="scrim"></div>
+ <h1><span class="mask"><span style="--d:.15s">Tires, wheels and flat repair</span></span><span class="mask"><span style="--d:.27s">on Route 130 in Bordentown</span></span></h1>
+ <p class="sub lift" style="--d:.5s">New and quality used tires, custom wheels and quick installs. No appointment needed for most jobs.</p>
+ <div class="row lift" style="--d:.65s">
+  <a class="btn" href="tel:+18564265639"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (856) 426-5639</a>
+  <a class="btn glass" href="https://www.google.com/maps/search/?api=1&query=Bordentown+Auto+%26+Tire+Center+201+US-130+Bordentown+NJ" target="_blank" rel="noopener">Get directions</a>
+ </div>
+ <div class="proof lift" style="--d:.8s"><span>4.6 ★ on Google, 188 reviews</span><span>Opens 9 AM</span><span>Financing available</span></div>
+ <p class="concept lift" style="--d:.9s">Website concept made for Bordentown Auto &amp; Tire Center. Not the official site.</p>
+ <svg class="cue" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</section>
+
+<section class="panel" id="new" data-theme="photo" data-parallax data-in>
+ <div class="media"><img loading="lazy" src="https://images.unsplash.com/photo-1601411101851-ea0e07766235?auto=format&fit=crop&w=2000&q=72" alt="A new tire on an alloy wheel"></div><div class="scrim"></div>
+ <h2><span class="mask"><span>New tires</span></span></h2>
+ <p class="sub lift" style="--d:.15s">Major brands in your size, mounted and balanced while you wait.</p>
+ <div class="row"><a class="btn" href="tel:+18564265639">Call for a price</a><a class="btn glass" href="#sidewall">Find your tire size</a></div>
+</section>
+
+<section class="panel" id="used" data-theme="photo" data-parallax data-in>
+ <div class="media"><img loading="lazy" src="https://images.unsplash.com/photo-1527266258038-6ae3e089a609?auto=format&fit=crop&w=2000&q=72" alt="A stack of used tires"></div><div class="scrim"></div>
+ <h2><span class="mask"><span>Quality used tires</span></span></h2>
+ <p class="sub lift" style="--d:.15s">Inspected used tires that save money without cutting corners.</p>
+ <div class="row"><a class="btn" href="tel:+18564265639">Ask what's in stock</a><a class="btn glass" href="#visit">Drive over</a></div>
+</section>
+
+<section class="panel" id="wheels" data-theme="photo" data-parallax data-in style="--pos:50% 60%">
+ <div class="media"><img loading="lazy" src="https://images.unsplash.com/photo-1769021955465-f4aeea1dde99?auto=format&fit=crop&w=2000&q=72" alt="A white custom wheel on a car"></div><div class="scrim"></div>
+ <h2><span class="mask"><span>Custom wheels</span></span></h2>
+ <p class="sub lift" style="--d:.15s">Rims and wheel-and-tire packages that change the whole look of your car.</p>
+ <div class="row"><a class="btn" href="tel:+18564265639">Talk wheels</a><a class="btn glass" href="#finance">Pay over time</a></div>
+</section>
+
+<section class="panel" id="flats" data-theme="photo" data-parallax data-in>
+ <div class="media"><img loading="lazy" src="https://images.unsplash.com/photo-1593699199342-59b40e08f0ac?auto=format&fit=crop&w=2000&q=72" alt="An impact wrench on a wheel's lug nuts"></div><div class="scrim"></div>
+ <h2><span class="mask"><span>Flats &amp; balancing</span></span></h2>
+ <p class="sub lift" style="--d:.15s">Patches, plugs, rotations and balancing. Pull in and we'll take a look.</p>
+ <div class="row"><a class="btn" href="tel:+18564265639">Call ahead</a><a class="btn glass" href="#story">How a visit goes</a></div>
+</section>
+
+<section class="sec chalk" id="sidewall" data-theme="light" data-in><div class="wrap">
+ <h2><span class="mask"><span>Read the size off your tire</span></span></h2>
+ <p class="lede lift" style="--d:.1s">That code on the sidewall is everything we need to quote you on the phone. Tap each part to see what it means.</p>
+ <div class="tool lift" style="--d:.2s">
+  <div>
+   <div class="code" id="code" role="group" aria-label="Example tire size P225/65R17 102H">
+    <button aria-pressed="true" data-k="0">P</button><button aria-pressed="false" data-k="1">225</button><span class="sep">/</span><button aria-pressed="false" data-k="2">65</button><button aria-pressed="false" data-k="3">R</button><button aria-pressed="false" data-k="4">17</button><button aria-pressed="false" data-k="5">102</button><button aria-pressed="false" data-k="6">H</button>
+    <span class="marker" id="marker"></span>
+   </div>
+   <p class="hint">Example size. Yours is printed on the side of the tire, near the rim.</p>
+  </div>
+  <div class="explain" id="explain" aria-live="polite">
+   <div class="on"><small>Tire type</small><h3>P = passenger car</h3><p>LT means light truck. No letter at all usually means a European metric size. All of them fit in our shop.</p></div>
+   <div><small>Width</small><h3>225 mm wide</h3><p>How wide the tread is, edge to edge, in millimeters. Wider usually means more grip and a sportier look.</p></div>
+   <div><small>Aspect ratio</small><h3>65% as tall as it is wide</h3><p>The sidewall height. Lower numbers mean a thinner sidewall, common with bigger custom wheels.</p></div>
+   <div><small>Construction</small><h3>R = radial</h3><p>Almost every car tire made today is radial. You can skip this one when you call.</p></div>
+   <div><small>Wheel size</small><h3>Fits a 17-inch wheel</h3><p>The rim diameter. Going up to a bigger custom wheel? We'll match a tire that keeps your speedometer honest.</p></div>
+   <div><small>Load index</small><h3>102 = 1,874 lb per tire</h3><p>How much weight each tire can carry. Replacements should match or beat the number on your door sticker.</p></div>
+   <div><small>Speed rating</small><h3>H = up to 130 mph</h3><p>The top speed the tire is built for. T, H and V are the most common on everyday cars.</p></div>
+  </div>
+  <div class="tool-foot"><p>Read us the numbers and we'll tell you what we have, new and used, before you drive over.</p><a class="btn" href="tel:+18564265639">Call with your size</a></div>
  </div>
 </div></section>
 
-<section id="how" class="how g"><div class="in">
- <h2>No runaround</h2>
- <p class="lede">No appointment needed for most jobs.</p>
- <ol class="steps">
-  <li><h3>Call or pull in</h3><p>Tell us your tire size, or just drive over to 201 Route 130.</p></li>
-  <li><h3>Get a straight price</h3><p>We show you new and used options that fit your budget.</p></li>
-  <li><h3>Roll out</h3><p>Most installs are done quickly so you can get on with your day.</p></li>
+<section class="sec story" id="story" data-theme="dark"><div class="wrap">
+ <div class="stick" data-in>
+  <h2><span class="mask"><span>How a visit goes</span></span></h2>
+  <p class="lede lift" style="--d:.1s">No runaround. Reviewers keep saying the same three things: quick, fair, and treated right.</p>
+  <img class="lift" style="--d:.2s" loading="lazy" src="https://images.unsplash.com/photo-1675034743372-672c3c3f8377?auto=format&fit=crop&w=1100&q=70" alt="A tire shop wall lined with wheels" id="finance">
+ </div>
+ <ol class="steps" id="steps">
+  <li><h3>Call or pull in</h3><p>Tell us your tire size on the phone, or just drive over to 201 Route 130. Most jobs don't need an appointment.</p></li>
+  <li><h3>Get a straight price</h3><p>We show you new and quality used options side by side, so you pick what fits your budget.</p></li>
+  <li><h3>Mounted, balanced, rolling</h3><p>Most installs are done quickly, so you can get on with your day.</p></li>
+  <li><h3>Pay now or over time</h3><p>Financing is available, so a blowout doesn't have to wreck your week. Ask about it when you call.</p></li>
  </ol>
 </div></section>
 
-<div id="finance" class="split">
- <img loading="lazy" src="https://images.unsplash.com/photo-1675034743372-672c3c3f8377?auto=format&fit=crop&w=1200&q=70" alt="A tire shop wall lined with wheels">
- <div class="fin">
-  <h2>Tires now. Pay over time.</h2>
-  <p>Financing options are available, so a blowout doesn't have to wreck your week. Ask about it when you call.</p>
-  <a class="btn dark" href="tel:+18564265639">Ask about financing</a>
- </div>
-</div>
-
-<section id="visit" class="visit g"><div class="in">
- <div>
-  <h2>Find us</h2>
+<section class="sec visit" id="visit" data-theme="light"><div class="wrap">
+ <div data-in>
+  <h2><span class="mask"><span>Find the shop</span></span></h2>
   <dl class="rows">
    <div><dt>Address</dt><dd>201 US-130<br>Bordentown, NJ 08505</dd></div>
    <div><dt>Phone</dt><dd><a href="tel:+18564265639">(856) 426-5639</a></dd></div>
    <div><dt>Hours</dt><dd>Opens 9 AM. Call for today's closing time.</dd></div>
+   <div><dt>Payment</dt><dd>Financing available</dd></div>
   </dl>
-  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bordentown+Auto+%26+Tire+Center+201+US-130+Bordentown+NJ" target="_blank" rel="noopener">Directions</a>
+  <div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bordentown+Auto+%26+Tire+Center+201+US-130+Bordentown+NJ" target="_blank" rel="noopener">Get directions</a><a class="btn ink" href="tel:+18564265639">Call the shop</a></div>
  </div>
  <iframe class="map" loading="lazy" title="Map to Bordentown Auto and Tire Center" src="https://www.google.com/maps?q=201+US-130,+Bordentown,+NJ+08505&output=embed"></iframe>
 </div></section>
 </main>
-<footer>© 2026 Bordentown Auto &amp; Tire Center · 201 US-130, Bordentown NJ<br>Design concept, not the official website. Stock photos from Unsplash stand in for your own.</footer>
+<footer data-theme="dark"><div class="wrap"><div><b>Bordentown Auto &amp; Tire</b><br>201 US-130, Bordentown, NJ 08505 · (856) 426-5639</div><div>Design concept, not the official website.<br>Stock photos stand in for your own.</div></div></footer>
 <a class="btn callbar" href="tel:+18564265639">Tap to call (856) 426-5639</a>
+
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var hdr=document.getElementById('hdr'),themed=[].slice.call(document.querySelectorAll('[data-theme]')),lastY=scrollY,menuOpen=false;
+
+ // first panel animates in on load
+ requestAnimationFrame(function(){document.getElementById('top').classList.add('in')});
+
+ // everything marked data-in animates when it reaches the screen
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -18% 0px'});
+ document.querySelectorAll('[data-in]').forEach(function(el){io.observe(el)});
+
+ var plx=[].slice.call(document.querySelectorAll('[data-parallax]')).map(function(s){return{s:s,m:s.querySelector('.media')}});
+ var steps=[].slice.call(document.querySelectorAll('#steps li'));
+
+ function frame(){
+  var y=scrollY,vh=innerHeight,h=hdr.offsetHeight,theme='light';
+  for(var i=0;i<themed.length;i++){var r=themed[i].getBoundingClientRect();if(r.top<=h/2&&r.bottom>h/2){theme=themed[i].dataset.theme;break}}
+  hdr.classList.toggle('photo',theme==='photo');
+  if(!menuOpen){if(y>lastY+4&&y>vh*.6)hdr.classList.add('hide');else if(y<lastY-4)hdr.classList.remove('hide')}
+  lastY=y;
+  if(!reduce)plx.forEach(function(p){
+   var r=p.s.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)return;
+   var t=Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/(vh/2+r.height/2)));
+   p.m.style.transform='translate3d(0,'+(t*r.height*-.07).toFixed(1)+'px,0)';
+  });
+  steps.forEach(function(li){var r=li.getBoundingClientRect();if(r.top<vh*.62)li.classList.add('lit');else if(!reduce)li.classList.remove('lit')});
+ }
+ var ticking=false;
+ addEventListener('scroll',function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){frame();ticking=false})},{passive:true});
+ addEventListener('resize',frame);frame();
+ if(reduce)steps.forEach(function(li){li.classList.add('lit')});
+
+ // menu
+ var dr=document.getElementById('drawer'),mb=document.getElementById('menub');
+ function setMenu(o){menuOpen=o;dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',!o);mb.setAttribute('aria-expanded',o);if(o)dr.querySelector('.x').focus()}
+ mb.addEventListener('click',function(){setMenu(true)});
+ dr.querySelectorAll('[data-close]').forEach(function(el){el.addEventListener('click',function(){setMenu(false)})});
+ addEventListener('keydown',function(e){if(e.key==='Escape'&&menuOpen)setMenu(false)});
+
+ // sidewall reader
+ var code=document.getElementById('code'),btns=[].slice.call(code.querySelectorAll('button')),mk=document.getElementById('marker'),ex=document.querySelectorAll('#explain div'),cur=0;
+ function place(){var b=btns[cur];mk.style.width=b.offsetWidth+'px';mk.style.transform='translate('+b.offsetLeft+'px,'+(b.offsetTop+b.offsetHeight-code.offsetHeight+8)+'px)'}
+ function pick(i){btns[cur].setAttribute('aria-pressed','false');ex[cur].classList.remove('on');cur=i;btns[i].setAttribute('aria-pressed','true');ex[i].classList.add('on');place()}
+ btns.forEach(function(b,i){b.addEventListener('click',function(){pick(i)});b.addEventListener('mouseenter',function(){if(matchMedia('(pointer:fine)').matches)pick(i)})});
+ addEventListener('resize',place);document.fonts&&document.fonts.ready.then(place);place();
+})();
+</script>
 </body>
 </html>
