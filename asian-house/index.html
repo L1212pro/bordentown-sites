@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Asian House | Chinese, Thai and sushi on Route 130, Bordentown NJ (concept)</title>
+<meta name="description" content="Asian House, 2144 US-130 in the Shops at Mallard Creek, Bordentown NJ. Chinese, Thai and sushi. Eat in, pick up or delivery. Tuesday to Sunday 11 AM to 9 PM. (609) 499-8886.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Asian House","servesCuisine":["Chinese","Thai","Sushi"],"telephone":"+1-609-499-8886","address":{"@type":"PostalAddress","streetAddress":"2144 US-130 #10","addressLocality":"Bordentown","addressRegion":"NJ","postalCode":"08505"},"openingHours":"Tu-Su 11:00-21:00"}</script>
+<style>
+:root{
+ --soy:#1A1614;--cinnabar:#C8402B;--cin-dk:#A83322;--scallion:#6F8F3F;
+ --rice:#F5F2EC;--line:#E3DDD3;--muted:#6E655E;--ondark:#D8D0C6;--dline:#3A322D;
+ --r:3px;--out:cubic-bezier(.16,1,.3,1);--ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:74px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;color:var(--soy);background:var(--rice);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.005em;text-wrap:balance}
+:focus-visible{outline:2px solid var(--cinnabar);outline-offset:3px}
+.g{padding-inline:max(5vw,16px)}
+.in{max-width:1200px;margin:auto}
+.note{background:#000;color:var(--ondark);font-size:13px;text-align:center;padding:7px 16px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:var(--r);background:var(--cinnabar);color:#fff;font:600 16px "Hanken Grotesk",sans-serif;text-decoration:none;border:1.5px solid var(--cinnabar);transition:background-color .22s var(--ease),border-color .22s var(--ease),color .22s var(--ease),transform .15s var(--ease)}
+.btn:hover{background:var(--cin-dk);border-color:var(--cin-dk)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.line:hover{background:#fff;color:var(--soy);border-color:#fff}
+.btn.ink{background:transparent;color:var(--soy);border-color:var(--soy)}
+.btn.ink:hover{background:var(--soy);color:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+header{position:sticky;top:0;z-index:20;background:var(--soy);color:#fff;border-bottom:1px solid var(--dline)}
+nav{display:flex;align-items:center;gap:28px;height:70px}
+.logo{text-decoration:none;line-height:1;display:flex;align-items:baseline;gap:12px}
+.logo b{font:400 26px "Young Serif",serif}
+.logo small{font-size:13px;color:var(--ondark)}
+nav ul{display:flex;gap:26px;list-style:none;margin-left:auto}
+nav ul a{text-decoration:none;font-weight:500;color:var(--ondark);transition:color .2s}
+nav ul a:hover{color:#fff}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+
+/* hero */
+.hero{background:var(--soy);color:#fff;display:grid;grid-template-columns:1fr 1.05fr;min-height:min(680px,calc(100svh - 104px))}
+.hero .copy{padding:clamp(48px,7vw,96px) clamp(24px,4vw,64px) clamp(48px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;max-width:640px;margin-left:auto;width:100%}
+.hero h1{font-size:clamp(40px,4.4vw,60px);margin-bottom:20px}
+.hero p{font-size:19px;color:var(--ondark);max-width:28em;margin-bottom:30px}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:settle 2.2s var(--out) forwards}
+@keyframes settle{to{transform:none}}
+.rise{opacity:0;transform:translateY(14px);animation:rise .8s var(--out) forwards;animation-delay:var(--d,.3s)}
+@keyframes rise{to{opacity:1;transform:none}}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;padding-top:22px;border-top:1px solid var(--dline);font-size:15px;color:var(--ondark)}
+.facts span{display:inline-flex;align-items:center;gap:9px}
+.facts strong{color:#fff;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--scallion);flex:none}
+.closed .dot{background:var(--cinnabar)}
+
+/* hours band */
+.band{background:var(--cinnabar);color:#fff;padding-block:clamp(30px,4vw,46px)}
+.band .in{display:flex;align-items:center;justify-content:space-between;gap:16px 40px;flex-wrap:wrap}
+.band p{font:400 clamp(24px,2.8vw,36px)/1.2 "Young Serif",serif;max-width:24em}
+.band .btn{background:#fff;color:var(--cinnabar);border-color:#fff}
+.band .btn:hover{background:var(--soy);color:#fff;border-color:var(--soy)}
+
+section{padding-block:clamp(60px,8.5vw,112px)}
+h2{font-size:clamp(32px,3.8vw,50px);margin-bottom:14px}
+.lede{max-width:36em;font-size:18px;color:#3d3531;margin-bottom:48px;text-wrap:pretty}
+
+/* menu */
+.menu .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.stage{position:sticky;top:96px;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:#2a2421}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s var(--ease)}
+.stage img.on{opacity:1}
+.stage figcaption{position:absolute;left:14px;bottom:14px;background:rgba(26,22,20,.78);color:#fff;font-size:14px;padding:6px 10px;border-radius:var(--r)}
+.grp{padding-bottom:40px}
+.grp+.grp{padding-top:34px;border-top:1px solid var(--line)}
+.grp h3{font-size:24px;margin-bottom:6px;position:relative;padding-left:0;transition:padding-left .3s var(--out)}
+.grp h3::before{content:"";position:absolute;left:0;top:.15em;bottom:.15em;width:4px;border-radius:2px;background:var(--scallion);transform:scaleY(0);transition:transform .3s var(--out)}
+.grp.active h3{padding-left:16px}
+.grp.active h3::before{transform:scaleY(1)}
+.grp .sub{font-size:15px;color:var(--muted);margin-bottom:14px}
+.grp ul{list-style:none}
+.grp li{display:flex;align-items:baseline;gap:10px;padding:9px 0;font-size:17px}
+.grp li::after{content:"";order:1;flex:1;border-bottom:2px dotted #CFC6B9;transform:translateY(-4px)}
+.grp li span{order:0}
+.grp li b{order:2;font:400 18px "Young Serif",serif;color:var(--cinnabar)}
+.also{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;margin-top:8px}
+.also h3{font-size:20px;margin-bottom:8px}
+.also p{color:#3d3531;font-size:16px}
+
+/* ways */
+.ways{background:#fff}
+.ways ol{list-style:none;display:grid;grid-template-columns:1.2fr 1fr 1fr;border-top:1px solid var(--line)}
+.ways li{padding:30px 28px 8px 0}
+.ways li+li{padding-left:28px;border-left:1px solid var(--line)}
+.ways .n{font:400 44px "Young Serif",serif;color:var(--cinnabar);line-height:1;margin-bottom:14px;display:block}
+.ways h3{font-size:24px;margin-bottom:8px}
+.ways p{color:#3d3531;max-width:24em}
+
+/* strip */
+.strip{padding-block:0 clamp(60px,8.5vw,112px);background:#fff}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px);padding-bottom:12px;scrollbar-width:thin}
+.reel figure{flex:0 0 clamp(250px,28vw,380px);scroll-snap-align:start}
+.reel img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.reel figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+
+/* visit */
+.visit{background:var(--soy);color:#fff}
+.visit .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.visit h2{margin-bottom:18px}
+.visit address{font-style:normal;font-size:19px;margin-bottom:6px}
+.visit .where{color:var(--ondark);margin-bottom:26px}
+.visit .phone{display:inline-block;font:400 30px "Young Serif",serif;text-decoration:none;margin-bottom:28px;border-bottom:2px solid var(--cinnabar)}
+.hours{list-style:none;border-top:1px solid var(--dline);margin-bottom:24px}
+.hours li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--dline);color:var(--ondark)}
+.hours li.today{color:#fff;font-weight:600}
+.hours li.today span:first-child::after{content:"Today";margin-left:10px;font-size:12px;font-weight:600;background:var(--cinnabar);color:#fff;padding:2px 7px;border-radius:var(--r);vertical-align:2px}
+.status{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:22px}
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.4;background:#2a2421}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.05)}
+.access{font-size:15px;color:var(--ondark);margin-top:16px}
+
+footer{background:#0f0c0b;color:var(--ondark);font-size:14px;padding-block:36px 96px}
+footer .in{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap}
+footer b{font:400 22px "Young Serif",serif;color:#fff;display:block;margin-bottom:4px}
+.callbar{display:none}
+
+@media(max-width:900px){
+ nav ul{display:none}
+ .logo small{display:none}
+ nav .btn{margin-left:auto}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero .ph{order:-1;aspect-ratio:4/3}
+ .hero .copy{padding:36px max(5vw,16px) 44px;margin:0;max-width:none}
+ .hero h1{font-size:clamp(36px,9vw,48px)}
+ .hero p{font-size:17px}
+ .menu .wrap{grid-template-columns:1fr}
+ .stage{position:relative;top:0;aspect-ratio:16/10}
+ .stage figcaption{display:none}
+ .grp.active h3{padding-left:0}
+ .grp.active h3::before{transform:scaleY(0)}
+ .ways ol{grid-template-columns:1fr}
+ .ways li,.ways li+li{padding:24px 0 20px;border-left:0}
+ .ways li+li{border-top:1px solid var(--line)}
+ .visit .in{grid-template-columns:1fr}
+ .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+}
+@media(prefers-reduced-motion:reduce){
+ .rise{animation:none;opacity:1;transform:none}
+ .hero .ph img{animation:none;transform:none}
+ .stage img,.grp h3,.grp h3::before{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="note">Website concept for Asian House. Not the official site yet.</div>
+<header class="g"><nav class="in">
+ <a class="logo" href="#top"><b>Asian House</b><small>Chinese · Thai · Sushi bar</small></a>
+ <ul><li><a href="#menu">Menu</a></li><li><a href="#ways">Eat in or take out</a></li><li><a href="#visit">Hours &amp; directions</a></li></ul>
+ <a class="btn" href="tel:+16094998886">Call to order</a>
+</nav></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <div class="copy">
+  <h1 class="rise" style="--d:.15s">Chinese, Thai and sushi on Route 130 in Bordentown</h1>
+  <p class="rise" style="--d:.3s">A neighborhood restaurant in the Shops at Mallard Creek. Sit down for sushi and General Tso's chicken, call ahead for pick up, or get it delivered.</p>
+  <div class="cta rise" style="--d:.45s"><a class="btn" href="tel:+16094998886">Call (609) 499-8886</a><a class="btn line" href="#menu">See the menu</a></div>
+  <div class="facts rise" style="--d:.6s">
+   <span id="status"><span class="dot"></span><span id="statusText">Tuesday to Sunday, 11 AM to 9 PM</span></span>
+   <span><strong>4.2</strong> on Google from 237 reviews</span>
+  </div>
+ </div>
+ <div class="ph"><img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=1600&q=75&auto=format&fit=crop" alt="Sushi and maki rolls on a dark slate, seen from above" fetchpriority="high"></div>
+</section>
+
+<div class="band g"><div class="in">
+ <p>Open Tuesday to Sunday, 11 AM to 9 PM. Closed Mondays.</p>
+ <a class="btn" href="#visit">Get directions</a>
+</div></div>
+
+<section class="menu g" id="menu"><div class="in">
+ <h2>From the menu</h2>
+ <p class="lede">A few of the dishes with posted prices. Rice comes with the entrées. The full menu has more Chinese dishes, Thai food and sushi rolls, so call for anything you don't see here.</p>
+ <div class="wrap">
+  <figure class="stage" aria-hidden="true">
+   <img class="on" data-k="app" src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1000&q=70&auto=format&fit=crop" alt="">
+   <img data-k="sushi" src="https://images.unsplash.com/photo-1582450871972-ab5ca641643d?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+   <img data-k="chicken" src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+   <img data-k="pork" src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+   <img data-k="fun" src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+   <figcaption id="cap">Appetizers</figcaption>
+  </figure>
+  <div class="list">
+   <div class="grp active" data-k="app" data-c="Appetizers"><h3>Appetizers</h3><ul>
+    <li><span>Egg roll</span><b>$1.80</b></li>
+    <li><span>Shrimp egg roll</span><b>$2.10</b></li>
+   </ul></div>
+   <div class="grp" data-k="sushi" data-c="Sushi bar"><h3>Sushi bar</h3><p class="sub">Starters from the sushi bar</p><ul>
+    <li><span>Sushi appetizer, 4 pieces</span><b>$7.50</b></li>
+    <li><span>Sashimi appetizer, 7 pieces</span><b>$8.50</b></li>
+   </ul></div>
+   <div class="grp" data-k="chicken" data-c="Chicken"><h3>Chicken</h3><p class="sub">Served with white rice</p><ul>
+    <li><span>Chicken with broccoli</span><b>$11.50</b></li>
+    <li><span>Chicken with mixed vegetables</span><b>$11.50</b></li>
+   </ul></div>
+   <div class="grp" data-k="pork" data-c="Roast pork"><h3>Roast pork</h3><p class="sub">Served with white rice</p><ul>
+    <li><span>Roast pork with broccoli</span><b>$11.50</b></li>
+    <li><span>Roast pork with mixed vegetables</span><b>$11.50</b></li>
+   </ul></div>
+   <div class="grp" data-k="fun" data-c="Chow fun"><h3>Chow fun</h3><p class="sub">Wide flat rice noodles</p><ul>
+    <li><span>Chicken chow fun</span><b>$10.75</b></li>
+    <li><span>Pork chow fun</span><b>$10.75</b></li>
+   </ul></div>
+   <div class="also">
+    <h3>What regulars order</h3>
+    <p>Google reviewers mention the sushi most, then General Tso's chicken, miso soup and hibachi. Prices can change, so check when you call.</p>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section class="ways g" id="ways"><div class="in">
+ <h2>Three ways to get dinner</h2>
+ <p class="lede">The same kitchen and the same menu, whichever way you order.</p>
+ <ol>
+  <li><span class="n">1</span><h3>Eat in</h3><p>Sit down in the dining room. The entrance, parking, seating and restroom are all wheelchair accessible.</p></li>
+  <li><span class="n">2</span><h3>Pick up</h3><p>Call (609) 499-8886 and it'll be bagged when you get there.</p></li>
+  <li><span class="n">3</span><h3>Delivery</h3><p>Order online through the delivery apps linked on Google.</p></li>
+ </ol>
+</div></section>
+
+<div class="strip">
+ <div class="reel" tabindex="0" aria-label="Food photos">
+  <figure><img src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=800&q=70&auto=format&fit=crop" alt="A wooden sushi boat full of rolls and nigiri" loading="lazy"><figcaption>Sushi platters</figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&q=70&auto=format&fit=crop" alt="Shrimp pad thai with bean sprouts" loading="lazy"><figcaption>Thai noodles</figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1607301406259-dfb186e15de8?w=800&q=70&auto=format&fit=crop" alt="A plate of salmon rolls with soy sauce and chopsticks" loading="lazy"><figcaption>Rolls</figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=800&q=70&auto=format&fit=crop" alt="A bowl of creamy noodle soup topped with sliced chicken and herbs" loading="lazy"><figcaption>Noodle soups</figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1617622141675-d3005b9067c5?w=800&q=70&auto=format&fit=crop" alt="A bowl of stir-fried lo mein with cabbage" loading="lazy"><figcaption>Lo mein</figcaption></figure>
+ </div>
+</div>
+
+<section class="visit g" id="visit"><div class="in">
+ <div>
+  <h2>Find us on Route 130</h2>
+  <address>2144 US-130 #10, Bordentown, NJ 08505</address>
+  <p class="where">In the Shops at Mallard Creek on Route 130 North, with its own parking lot.</p>
+  <a class="phone" href="tel:+16094998886">(609) 499-8886</a>
+  <p class="status" id="now"><span class="dot"></span><span id="nowText">Tuesday to Sunday, 11 AM to 9 PM</span></p>
+  <ul class="hours" id="hours">
+   <li data-d="2"><span>Tuesday</span><span>11 AM – 9 PM</span></li>
+   <li data-d="3"><span>Wednesday</span><span>11 AM – 9 PM</span></li>
+   <li data-d="4"><span>Thursday</span><span>11 AM – 9 PM</span></li>
+   <li data-d="5"><span>Friday</span><span>11 AM – 9 PM</span></li>
+   <li data-d="6"><span>Saturday</span><span>11 AM – 9 PM</span></li>
+   <li data-d="0"><span>Sunday</span><span>11 AM – 9 PM</span></li>
+   <li data-d="1"><span>Monday</span><span>Closed</span></li>
+  </ul>
+  <div class="cta"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Asian+House+Restaurant+2144+US-130+Bordentown+NJ+08505">Get directions</a><a class="btn line" href="tel:+16094998886">Call to order</a></div>
+ </div>
+ <div>
+  <div class="map"><iframe title="Map to Asian House, 2144 US-130, Bordentown NJ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Asian+House+Restaurant,+2144+US-130,+Bordentown,+NJ+08505&output=embed"></iframe></div>
+  <p class="access">Wheelchair-accessible entrance, parking, seating and restroom.</p>
+ </div>
+</div></section>
+</main>
+
+<footer class="g"><div class="in">
+ <div><b>Asian House</b>Chinese, Thai and sushi · 2144 US-130 #10, Bordentown, NJ · (609) 499-8886</div>
+ <div>Website concept by Liev Grushin. Photos from Unsplash: stock photos stand in for your own.</div>
+</div></footer>
+<a class="btn callbar" href="tel:+16094998886">Call to order (609) 499-8886</a>
+
+<script>
+(function(){
+ // open / closed from the real hours: Tue-Sun 11-21, Mon closed
+ var H=[[11,21],null,[11,21],[11,21],[11,21],[11,21],[11,21]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function fmt(h){return (h%12||12)+(h<12?' AM':' PM')}
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ function g(t){return p.find(function(x){return x.type===t}).value}
+ var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')],hr=(+g('hour'))%24+(+g('minute'))/60;
+ var t=H[wd],open=t&&hr>=t[0]&&hr<t[1],msg;
+ if(open)msg='Open now until '+fmt(t[1]);
+ else{var k=wd;for(var i=0;i<8;i++){var s=H[k];if(s&&(i>0||hr<s[0])){msg='Closed now · opens '+(i===0?'today':i===1?'tomorrow':N[k])+' at '+fmt(s[0]);break}k=(k+1)%7}}
+ document.getElementById('statusText').textContent=msg;
+ document.getElementById('nowText').textContent=msg;
+ if(!open){document.getElementById('status').classList.add('closed');document.getElementById('now').classList.add('closed')}
+ var row=document.querySelector('#hours li[data-d="'+wd+'"]');if(row)row.classList.add('today');
+
+ // menu: photo follows the section being read
+ var grps=[].slice.call(document.querySelectorAll('.grp')),imgs=[].slice.call(document.querySelectorAll('.stage img')),cap=document.getElementById('cap');
+ function show(gp){grps.forEach(function(x){x.classList.toggle('active',x===gp)});imgs.forEach(function(im){im.classList.toggle('on',im.dataset.k===gp.dataset.k)});cap.textContent=gp.dataset.c}
+ var wide=matchMedia('(min-width:901px)');
+ if(wide.matches&&'IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)show(e.target)})},{rootMargin:'-45% 0px -50% 0px'});
+  grps.forEach(function(x){io.observe(x)});
+ }
+ grps.forEach(function(x){x.addEventListener('mouseenter',function(){if(wide.matches)show(x)})});
+})();
+</script>
+</body>
+</html>
