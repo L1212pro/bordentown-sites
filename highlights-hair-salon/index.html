@@ -4,163 +4,297 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Highlight's Hair Salon | Website concept</title>
+<title>Highlight's Hair Salon | Color and cuts on Farnsworth Ave, Bordentown (concept)</title>
+<meta name="description" content="Balayage, highlights, color correction, cuts and bridal hair at Highlight's Hair Salon, 309 Farnsworth Ave, Bordentown NJ.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--rose:#e9c3c6;--blush:#f7e6e4;--plum:#3a1d2b;--wine:#7d2f4a;--gold:#c99a5b}
-*{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font:17px/1.65 Jost,system-ui,sans-serif;color:var(--plum);background:var(--blush);overflow-x:clip}
-img{max-width:100%;display:block}
+:root{
+ --blush:#F7E6E4;--plum:#3A1D2B;--wine:#7D2F4A;--rose:#EBCBCD;--line:#DDC3C2;
+ --r:3px;--out:cubic-bezier(.16,1,.3,1);--ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:76px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:400 17px/1.65 Jost,system-ui,sans-serif;color:var(--plum);background:var(--blush);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:"Gilda Display",Georgia,serif;font-weight:400;line-height:1.04}
-.note{background:var(--plum);color:#e9c3c6;font-size:13px;text-align:center;padding:7px 16px}
+h1,h2,h3{font-family:"Gilda Display",Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
 .g{padding-inline:max(5vw,16px)}
 .in{max-width:1240px;margin:auto}
-header{position:sticky;top:0;z-index:9;background:var(--rose)}
-nav{display:flex;align-items:center;gap:30px;height:70px}
-.logo{font-family:"Gilda Display",serif;font-size:26px;text-decoration:none}
-nav ul{display:flex;gap:28px;list-style:none;margin-left:auto}
-nav ul a{text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;background:var(--plum);color:#fff;font-weight:500;text-decoration:none;transition:background .2s}
-.btn:hover{background:var(--wine)}
-.btn.line{background:transparent;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}
-.btn.line:hover{background:var(--plum);color:#fff}
-.hero{background:var(--rose)}
-.hero .in{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;min-height:min(680px,84vh)}
-.hero h1{font-size:clamp(48px,6.8vw,96px);margin-bottom:24px}
-.hero p{font-size:19px;font-weight:300;max-width:28em;margin-bottom:32px}
+.note{background:var(--plum);color:var(--rose);font-size:13px;text-align:center;padding:7px 16px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:var(--r);background:var(--plum);color:#fff;font-weight:500;font-size:16px;letter-spacing:.01em;text-decoration:none;border:1.5px solid var(--plum);transition:background-color .3s var(--ease),color .3s var(--ease),transform .15s var(--ease)}
+.btn:hover{background:var(--wine);border-color:var(--wine)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:var(--plum)}
+.btn.line:hover{background:var(--plum);color:#fff;border-color:var(--plum)}
+.btn.rose{background:var(--rose);color:var(--plum);border-color:var(--rose)}
+.btn.rose:hover{background:#fff;border-color:#fff}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero .pic{position:relative;align-self:end}
-.hero .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 0 0}
-.stamp{position:absolute;left:-28px;bottom:48px;width:132px;height:132px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-content:center;text-align:center;font-size:13px;line-height:1.3}
-.stamp b{font:30px/1 "Gilda Display",serif;color:var(--rose)}
-section{padding-block:clamp(56px,8vw,110px)}
-h2{font-size:clamp(40px,5.4vw,68px);margin-bottom:14px}
-.lede{max-width:34em;font-size:18px;font-weight:300;margin-bottom:46px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(235,203,205,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(58,29,43,.12)}
+nav{display:flex;align-items:center;gap:30px;height:72px}
+.logo{text-decoration:none;line-height:1}
+.logo b{display:block;font:400 28px "Gilda Display",serif}
+.logo small{display:block;font-size:12px;margin-top:3px;letter-spacing:.04em}
+nav ul{display:flex;gap:26px;list-style:none;margin-left:auto}
+nav ul a{text-decoration:none;position:relative}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s var(--out)}
+nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+nav .btn{min-height:44px;padding:0 20px}
+
+/* hero */
+.hero{background:var(--rose);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;min-height:min(700px,calc(100svh - 106px));padding-top:40px}
+.hero h1{font-size:clamp(36px,3.9vw,54px);margin-bottom:24px}
+.ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.ln>span{display:block;transform:translateY(110%);animation:up 1.1s var(--out) forwards;animation-delay:calc(.15s + var(--i,0)*.1s)}
+@keyframes up{to{transform:none}}
+.hero p{font-size:19px;font-weight:300;max-width:29em;margin-bottom:30px}
+.rise{opacity:0;transform:translateY(16px);animation:rise .9s var(--out) forwards;animation-delay:var(--d,.5s)}
+@keyframes rise{to{opacity:1;transform:none}}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:15px}
+.dot{width:9px;height:9px;border-radius:50%;background:#2F7D4E;box-shadow:0 0 0 0 rgba(47,125,78,.45);animation:ping 2.2s infinite}
+.closed .dot{background:var(--wine);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(47,125,78,0)}100%{box-shadow:0 0 0 0 rgba(47,125,78,0)}}
+.pic{position:relative;align-self:end}
+.arch{overflow:hidden;border-radius:999px 999px 0 0;clip-path:inset(100% 0 0 0 round 999px 999px 0 0);animation:curtain 1.4s var(--out) .1s forwards}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;transform:scale(1.15);animation:settle 2.2s var(--out) .1s forwards}
+@keyframes curtain{to{clip-path:inset(0 0 0 0 round 999px 999px 0 0)}}
+@keyframes settle{to{transform:none}}
+.seal{position:absolute;left:-44px;bottom:56px;width:140px;aspect-ratio:1;opacity:0;animation:rise .9s var(--out) 1s forwards}
+.seal .disc{position:absolute;inset:0;border-radius:50%;background:var(--plum)}
+.seal svg{position:absolute;inset:0;animation:spin 22s linear infinite}
+.seal text{font:400 11.5px Jost,sans-serif;fill:var(--rose);letter-spacing:.2em}
+.seal b{position:absolute;inset:0;display:grid;place-content:center;font:400 34px/1 "Gilda Display",serif;color:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+section{padding-block:clamp(64px,9vw,120px)}
+h2{font-size:clamp(36px,4.4vw,58px);margin-bottom:16px}
+.lede{max-width:34em;font-size:18px;font-weight:300;margin-bottom:48px}
+.reveal .ln>span{animation:none}
+.reveal.on .ln>span{animation:up 1.1s var(--out) forwards}
+
+/* services */
+.svc .head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:8px}
 .menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
-.menu h3{font-size:32px;padding-bottom:12px;border-bottom:1.5px solid var(--plum);margin-bottom:8px}
-.menu li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #dcc0bf}
-.menu li span:last-child{color:var(--wine);font-size:14px;white-space:nowrap}
-.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
-.strip img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.menu h3{font-size:30px;padding-bottom:14px;border-bottom:1.5px solid var(--plum);margin-bottom:4px}
+.menu ul{list-style:none}
+.menu li{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 12px;margin-inline:-12px;border-bottom:1px solid var(--line);isolation:isolate;transition:color .35s var(--ease)}
+.menu li::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--plum);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--out)}
+.menu li:hover{color:#fff}
+.menu li:hover::before{transform:none}
+.menu li span:first-child{font-size:18px}
+.menu li span:last-child{font-size:14px;color:var(--wine);white-space:nowrap;transition:color .35s}
+.menu li:hover span:last-child{color:var(--rose)}
+.menu .fine{font-size:15px;font-weight:300;margin-top:18px}
+
+/* gallery strip */
+.strip{overflow:hidden;padding-bottom:clamp(64px,9vw,120px)}
+.track{display:flex;gap:16px;width:max-content;animation:drift 60s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.track img{width:clamp(220px,22vw,320px);aspect-ratio:3/4;object-fit:cover;border-radius:var(--r);transition:transform .6s var(--out),filter .6s}
+.track img:hover{transform:translateY(-8px)}
+@keyframes drift{to{transform:translateX(calc(-50% - 8px))}}
+
+/* bridal */
 .bridal{background:var(--plum);color:var(--blush)}
-.bridal .in{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.bridal .in{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
 .bridal h2{color:#fff}
-.bridal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:0 0 999px 999px}
-.bridal .btn{background:var(--rose);color:var(--plum)}
-.quote{font:italic 30px/1.3 "Gilda Display",serif;color:var(--gold);margin:28px 0 34px}
-.about .in{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
-.hours{background:#fff;border-radius:28px;padding:34px}
-.hours h3{font-size:30px;margin-bottom:12px}
-.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #efdcda}
-.hours div:last-child{border:0}
-.hours .off{color:#a68a90}
+.bridal .lede{color:rgba(247,230,228,.86);margin-bottom:0}
+.barch{overflow:hidden;border-radius:0 0 999px 999px}
+.barch img{width:100%;aspect-ratio:4/5;object-fit:cover;transform:scale(1.12) translateY(var(--py,0px));will-change:transform}
+.quote{font:400 28px/1.3 "Gilda Display",serif;color:var(--rose);margin:30px 0 34px;padding-left:22px;border-left:2px solid var(--wine)}
+.quote small{display:block;font:300 14px Jost,sans-serif;color:rgba(247,230,228,.66);margin-top:8px}
+
+/* about + hours */
+.about .in{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:start}
+.facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:8px}
+.facts li{padding-top:12px;border-top:1px solid var(--line);font-size:15.5px}
+.hours{background:#fff;border-radius:var(--r);padding:34px 34px 26px;position:relative}
+.hours h3{font-size:28px;margin-bottom:4px}
+.hours .now{font-size:15px;margin-bottom:14px;color:var(--wine)}
+.hours ol{list-style:none;position:relative}
+.hours li{display:flex;justify-content:space-between;padding:11px 12px;margin-inline:-12px;border-bottom:1px solid #F0DFDD;position:relative;z-index:1;transition:color .3s}
+.hours li:last-child{border:0}
+.hours .off{color:#A8898F}
+.hours li.today{color:#fff}
+.hl{position:absolute;left:-12px;right:-12px;top:0;height:0;background:var(--wine);border-radius:var(--r);transition:transform .9s var(--out),height .9s var(--out);z-index:0}
+
+/* visit */
 .visit{background:var(--rose)}
-.visit .in{display:grid;grid-template-columns:1fr 1.3fr;gap:44px}
-.visit address{font-style:normal;font-size:22px;font-family:"Gilda Display",serif;margin-bottom:12px}
-.visit p{font-weight:300;margin-bottom:26px}
-.map{width:100%;min-height:380px;height:100%;border:0;border-radius:28px}
-footer{background:var(--plum);color:#cdb3b9;font-size:14px;text-align:center;padding:28px 16px 100px}
+.visit .in{display:grid;grid-template-columns:1fr 1.25fr;gap:48px}
+.visit address{font:400 26px/1.3 "Gilda Display",serif;font-style:normal;margin-bottom:14px}
+.visit p{font-weight:300;margin-bottom:28px}
+.map{width:100%;min-height:400px;height:100%;border:0;border-radius:var(--r)}
+footer{background:var(--plum);color:#CDB3B9;font-size:14px;padding:30px 0 104px}
+footer .in{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap}
 .callbar{display:none}
+
 @media(max-width:900px){
  nav ul{display:none}nav .btn{margin-left:auto}
- .hero .in,.bridal .in,.about .in,.visit .in,.menu{grid-template-columns:minmax(0,1fr)}
- .hero .in{padding-top:40px}.stamp{left:12px;width:112px;height:112px}
- .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
- .callbar{display:flex;position:fixed;inset:auto 12px 12px;z-index:10}
+ .hero .in,.bridal .in,.about .in,.visit .in,.menu,.svc .head{grid-template-columns:minmax(0,1fr)}
+ .svc .head{gap:0}
+ .hero .in{padding-top:32px;gap:36px;min-height:0}
+ .pic{max-width:480px;width:100%;margin-inline:auto}
+ .seal{left:-6px;width:110px;bottom:30px}
+ .seal text{font-size:10px}
+ .seal b{font-size:27px}
+ .bridal .in{gap:44px}
+ .callbar{display:flex;position:fixed;inset:auto 12px 12px;z-index:30;box-shadow:0 8px 24px rgba(58,29,43,.3)}
+}
+@media(max-width:480px){.cta .btn{width:100%}.facts{grid-template-columns:1fr}.hours{padding:26px 22px 18px}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .ln>span,.rise,.seal{opacity:1!important;transform:none!important}
+ .arch{clip-path:none}.arch img{transform:none}
 }
 </style>
 </head>
 <body>
 <div class="note">Website concept made for Highlight's Hair Salon. A free preview, not the official site.</div>
 <header class="g"><nav class="in">
- <a class="logo" href="#">Highlight's</a>
- <ul><li><a href="#services">Services</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#about">About</a></li><li><a href="#visit">Visit</a></li></ul>
- <a class="btn" href="tel:+16094995991">Book</a>
+ <a class="logo" href="./"><b>Highlight's</b><small>Hair Salon · Bordentown</small></a>
+ <ul><li><a href="#services">Services</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#about">Hours</a></li><li><a href="#visit">Visit</a></li></ul>
+ <a class="btn" href="tel:+16094995991">Call to book</a>
 </nav></header>
 
 <main>
 <section class="hero g" style="padding-block:0"><div class="in">
- <div>
-  <h1>Color, cuts, and the glow after.</h1>
-  <p>A family-owned salon on Farnsworth Avenue. Balayage, highlights, color correction and cuts, with care that keeps clients coming back for years.</p>
-  <div class="cta"><a class="btn" href="tel:+16094995991">Book an appointment</a><a class="btn line" href="#services">See services</a></div>
+ <div style="padding-bottom:40px">
+  <h1><span class="ln"><span style="--i:0">Hair color, highlights</span></span><span class="ln"><span style="--i:1">and cuts on Farnsworth</span></span><span class="ln"><span style="--i:2">Avenue in Bordentown</span></span></h1>
+  <p class="rise" style="--d:.55s">A family-owned salon for balayage, color correction, cuts and bridal hair, with care that keeps clients coming back for years.</p>
+  <div class="cta rise" style="--d:.65s"><a class="btn" href="tel:+16094995991">Call (609) 499-5991</a><a class="btn line" href="#services">See services</a></div>
+  <div class="status rise" style="--d:.8s" id="status"><span class="dot"></span><span id="statusText">Open Sunday, Wednesday to Saturday</span></div>
  </div>
  <div class="pic">
-  <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=75" alt="A woman with long balayage hair against a pink wall">
-  <div class="stamp"><b>4.6★</b>114 Google<br>reviews</div>
+  <div class="arch"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=75" alt="A woman with long balayage hair against a pink wall"></div>
+  <div class="seal" aria-label="4.6 stars from 114 Google reviews">
+   <span class="disc"></span>
+   <svg viewBox="0 0 140 140" aria-hidden="true"><defs><path id="ring" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#ring">114 Google reviews · 4.6 stars · </textPath></text></svg>
+   <b>4.6</b>
+  </div>
  </div>
 </div></section>
 
-<section id="services" class="g"><div class="in">
- <h2>Services</h2>
- <p class="lede">Every color appointment starts with a consultation, so the result suits your hair and your routine.</p>
+<section id="services" class="svc g"><div class="in">
+ <div class="head">
+  <h2 class="reveal"><span class="ln"><span>Services</span></span></h2>
+  <p class="lede" style="margin-bottom:40px">Every color appointment starts with a consultation, so the result suits your hair and your routine.</p>
+ </div>
  <div class="menu">
   <div><h3>Color</h3><ul>
-   <li><span>Balayage</span><span>Consult</span></li>
-   <li><span>Full &amp; partial highlights</span><span>Consult</span></li>
-   <li><span>Babylights</span><span>Consult</span></li>
-   <li><span>Root smudge</span><span>Consult</span></li>
-   <li><span>Color correction</span><span>Consult</span></li>
+   <li><span>Balayage</span><span>By consultation</span></li>
+   <li><span>Full &amp; partial highlights</span><span>By consultation</span></li>
+   <li><span>Babylights</span><span>By consultation</span></li>
+   <li><span>Root smudge</span><span>By consultation</span></li>
+   <li><span>Color correction</span><span>By consultation</span></li>
   </ul></div>
   <div><h3>Cuts &amp; styling</h3><ul>
-   <li><span>Women's cut &amp; style</span><span>Call</span></li>
-   <li><span>Layers, bobs &amp; short cuts</span><span>Call</span></li>
-   <li><span>Blowout</span><span>Call</span></li>
-   <li><span>Prom &amp; special-event hair</span><span>Call</span></li>
-   <li><span>Kids' cuts</span><span>Call</span></li>
-  </ul></div>
+   <li><span>Women's cut &amp; style</span><span>Call for pricing</span></li>
+   <li><span>Layers, bobs &amp; short cuts</span><span>Call for pricing</span></li>
+   <li><span>Blowout</span><span>Call for pricing</span></li>
+   <li><span>Prom &amp; special-event hair</span><span>Call for pricing</span></li>
+   <li><span>Kids' cuts</span><span>Call for pricing</span></li>
+  </ul>
+  <p class="fine">Not sure what to ask for? Bring a photo. We'll talk it through before anything starts.</p></div>
  </div>
 </div></section>
 
-<div class="strip">
- <img loading="lazy" src="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&fit=crop&w=600&h=800&q=70" alt="A stylist curling a client's hair">
- <img loading="lazy" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&h=800&q=70" alt="A blowout with a round brush">
- <img loading="lazy" src="https://images.unsplash.com/photo-1785456390070-9960e3997066?auto=format&fit=crop&w=600&h=800&q=70" alt="Long wavy blonde hair being styled">
- <img loading="lazy" src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=600&h=800&q=70" alt="A client at the shampoo bowl">
+<div class="strip" aria-label="Salon work">
+ <div class="track">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&fit=crop&w=640&h=850&q=70" alt="A stylist curling a client's hair">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=640&h=850&q=70" alt="A blowout with a round brush">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1785456390070-9960e3997066?auto=format&fit=crop&w=640&h=850&q=70" alt="Long wavy blonde hair being styled">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=640&h=850&q=70" alt="A client at the shampoo bowl">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=640&h=850&q=70" alt="Long balayage hair">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&fit=crop&w=640&h=850&q=70" alt="" aria-hidden="true">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=640&h=850&q=70" alt="" aria-hidden="true">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1785456390070-9960e3997066?auto=format&fit=crop&w=640&h=850&q=70" alt="" aria-hidden="true">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=640&h=850&q=70" alt="" aria-hidden="true">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=640&h=850&q=70" alt="" aria-hidden="true">
+ </div>
 </div>
 
 <section id="bridal" class="bridal g"><div class="in">
- <img loading="lazy" src="https://images.unsplash.com/photo-1542764824-4cdbd6c92dbe?auto=format&fit=crop&w=1000&q=70" alt="A bride with an updo by a window">
+ <div class="barch" id="barch"><img loading="lazy" src="https://images.unsplash.com/photo-1542764824-4cdbd6c92dbe?auto=format&fit=crop&w=1000&q=70" alt="A bride with an updo by a window"></div>
  <div>
-  <h2>Bridal &amp; events</h2>
-  <p class="lede" style="margin-bottom:0">Hair and makeup for brides, bridesmaids and prom, in the salon or at your venue. Wedding dates fill early, so reach out to hold yours.</p>
-  <p class="quote">"Bringing out the beauty in everyone."</p>
-  <a class="btn" href="tel:+16094995991">Ask about your date</a>
+  <h2 class="reveal"><span class="ln"><span>Bridal &amp; events</span></span></h2>
+  <p class="lede">Hair and makeup for brides, bridesmaids and prom, in the salon or at your venue. Wedding dates fill early, so reach out to hold yours.</p>
+  <p class="quote">"Bringing out the beauty in everyone."<small>The Highlight's motto</small></p>
+  <a class="btn rose" href="tel:+16094995991">Ask about your date</a>
  </div>
 </div></section>
 
 <section id="about" class="about g"><div class="in">
  <div>
-  <h2>Family-owned on Farnsworth</h2>
-  <p class="lede">Highlight's is run by owner Antonella and a small team of stylists who know their regulars by name. Walk-ins are welcome when a chair is open; an appointment is the surest way to get your spot.</p>
+  <h2 class="reveal"><span class="ln"><span>Family-owned on Farnsworth</span></span></h2>
+  <p class="lede" style="margin-bottom:32px">Highlight's is run by owner Antonella and a small team of stylists who know their regulars by name. Walk-ins are welcome when a chair is open; an appointment is the surest way to get your spot.</p>
+  <ul class="facts"><li>Card and mobile payments</li><li>On-site parking</li><li>Wheelchair-accessible restroom</li><li>4.6 stars from 114 Google reviews</li></ul>
  </div>
  <div class="hours">
   <h3>Hours</h3>
-  <div><span>Sunday</span><span>8 AM – 6 PM</span></div>
-  <div class="off"><span>Monday</span><span>Closed</span></div>
-  <div class="off"><span>Tuesday</span><span>Closed</span></div>
-  <div><span>Wednesday</span><span>10 AM – 3 PM</span></div>
-  <div><span>Thursday</span><span>10 AM – 8 PM</span></div>
-  <div><span>Friday</span><span>10 AM – 8 PM</span></div>
-  <div><span>Saturday</span><span>8 AM – 2 PM</span></div>
+  <p class="now" id="now">&nbsp;</p>
+  <ol id="hours">
+   <li data-d="0"><span>Sunday</span><span>8 AM – 6 PM</span></li>
+   <li data-d="1" class="off"><span>Monday</span><span>Closed</span></li>
+   <li data-d="2" class="off"><span>Tuesday</span><span>Closed</span></li>
+   <li data-d="3"><span>Wednesday</span><span>10 AM – 3 PM</span></li>
+   <li data-d="4"><span>Thursday</span><span>10 AM – 8 PM</span></li>
+   <li data-d="5"><span>Friday</span><span>10 AM – 8 PM</span></li>
+   <li data-d="6"><span>Saturday</span><span>8 AM – 2 PM</span></li>
+   <span class="hl" id="hl" aria-hidden="true"></span>
+  </ol>
  </div>
 </div></section>
 
 <section id="visit" class="visit g"><div class="in">
  <div>
-  <h2>Visit us</h2>
+  <h2 class="reveal"><span class="ln"><span>Visit us</span></span></h2>
   <address>309 Farnsworth Ave<br>Bordentown, NJ 08505</address>
-  <p><a href="tel:+16094995991">(609) 499-5991</a><br>Card and mobile payments · On-site parking · Wheelchair-accessible restroom</p>
-  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Highlight%27s+Hair+Salon+309+Farnsworth+Ave+Bordentown+NJ" target="_blank" rel="noopener">Directions</a>
+  <p><a href="tel:+16094995991">(609) 499-5991</a><br>Right on the main street, with on-site parking.</p>
+  <div class="cta"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Highlight%27s+Hair+Salon+309+Farnsworth+Ave+Bordentown+NJ" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+16094995991">Call to book</a></div>
  </div>
  <iframe class="map" loading="lazy" title="Map to Highlight's Hair Salon" src="https://www.google.com/maps?q=309+Farnsworth+Ave,+Bordentown,+NJ+08505&output=embed"></iframe>
 </div></section>
 </main>
-<footer>© 2026 Highlight's Hair Salon · 309 Farnsworth Ave, Bordentown NJ<br>Design concept, not the official website. Stock photos from Unsplash stand in for your own work.</footer>
+<footer class="g"><div class="in"><span>© 2026 Highlight's Hair Salon · 309 Farnsworth Ave, Bordentown NJ · (609) 499-5991</span><span>Design concept, not the official website. Stock photos stand in for your own work.</span></div></footer>
 <a class="btn callbar" href="tel:+16094995991">Tap to book (609) 499-5991</a>
+
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+ // open / closed from the real hours, in Bordentown's time zone
+ var H=[[8,18],null,null,[10,15],[10,20],[10,20],[8,14]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function fmt(h){return (h%12||12)+(h<12?' AM':' PM')}
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.find(function(x){return x.type==='weekday'}).value];
+ var hr=+p.find(function(x){return x.type==='hour'}).value%24+(+p.find(function(x){return x.type==='minute'}).value)/60;
+ var t=H[wd],open=t&&hr>=t[0]&&hr<t[1],msg;
+ if(open)msg='Open now until '+fmt(t[1]);
+ else{var k=wd,first=true;for(var i=0;i<8;i++){var s=H[k];if(s&&(!first||hr<s[0])){msg='Closed now · opens '+(i===0?'today':i===1?'tomorrow':N[k])+' at '+fmt(s[0]);break}k=(k+1)%7;first=false}}
+ document.getElementById('statusText').textContent=msg;
+ document.getElementById('now').textContent=msg;
+ if(!open)document.getElementById('status').classList.add('closed');
+
+ // slide the marker onto today's row once the table is on screen
+ var row=document.querySelector('#hours li[data-d="'+wd+'"]'),hl=document.getElementById('hl');
+ function mark(){hl.style.height=row.offsetHeight+'px';hl.style.transform='translateY('+row.offsetTop+'px)';row.classList.add('today')}
+ var hio=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(mark,reduce?0:250);hio.disconnect()}},{rootMargin:'0px 0px -20% 0px'});
+ hio.observe(document.getElementById('hours'));
+ addEventListener('resize',function(){if(row.classList.contains('today'))mark()});
+
+ // bridal photo drifts inside its arch
+ var ba=document.getElementById('barch');
+ if(!reduce){var tk=false;addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){var r=ba.getBoundingClientRect(),vh=innerHeight;var q=Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/(vh/2+r.height/2)));ba.style.setProperty('--py',(q*-30).toFixed(1)+'px');tk=false})},{passive:true})}
+})();
+</script>
 </body>
 </html>
