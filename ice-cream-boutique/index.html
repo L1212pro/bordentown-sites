@@ -78,22 +78,21 @@ h2{font-size:clamp(32px,3.8vw,50px);margin-bottom:14px}
 .side p{color:#4a403b;max-width:30em;margin-bottom:14px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:6px}
 .tags li{font-size:15px;font-weight:500;padding:5px 12px;border-radius:var(--r);background:var(--cream);border:1px solid var(--line)}
-.pics{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}
+.pics{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;aspect-ratio:16/10.5}
 .pic{border-radius:var(--r);overflow:hidden;background:#dfe6d6;transition:transform .3s var(--out)}
 .pic:hover{transform:translateY(-4px)}
 .pic img{width:100%;height:100%;object-fit:cover}
-.pics .a{aspect-ratio:4/4.4}
-.pics .b{aspect-ratio:4/4.4}
+.pics .pic{height:100%}
 .savory .pic{aspect-ratio:16/11}
 .savory{padding-top:clamp(0px,6vw,96px)}
 
 /* party */
 .party{background:var(--cherry);color:#fff;padding-block:0}
-.party .in{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
-.party .t{padding:clamp(44px,6vw,80px) clamp(24px,4vw,56px) clamp(44px,6vw,80px) 0}
+.party .in{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;max-width:none}
+.party .t{padding:clamp(44px,6vw,80px) clamp(24px,4vw,56px) clamp(44px,6vw,80px) max(5vw,16px,calc((100vw - 1180px) / 2))}
 .party h2{color:#fff}
 .party p{color:#FCE6E8;max-width:28em;margin-bottom:26px;font-size:18px}
-.party .ph{min-height:320px;position:relative;margin-right:calc(-1 * max(5vw,16px))}
+.party .ph{min-height:320px;position:relative}
 .party .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
 /* family */
@@ -140,8 +139,8 @@ footer b{font:400 21px "DM Serif Display",serif;color:#fff;display:block;margin-
  .two,.fam .in,.visit .in{grid-template-columns:1fr}
  .savory{padding-top:12px}
  .party .in{grid-template-columns:1fr}
- .party .t{padding:44px 0 28px}
- .party .ph{min-height:240px;margin:0 calc(-1 * max(5vw,16px))}
+ .party .t{padding:44px max(5vw,16px) 28px}
+ .party .ph{min-height:240px}
  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 }
 @media(prefers-reduced-motion:reduce){
@@ -192,7 +191,7 @@ footer b{font:400 21px "DM Serif Display",serif;color:#fff;display:block;margin-
    <ul class="tags"><li>Cups and cones</li><li>Milkshakes</li><li>Small-batch flavors</li></ul>
   </div>
   <div class="side savory">
-   <div class="pic"><img src="https://images.unsplash.com/photo-1512685076844-4161e436c4f5?w=900&q=70&auto=format&fit=crop" alt="A tray of baked empanadas on a floured counter" loading="lazy"></div>
+   <div class="pic"><img src="https://images.unsplash.com/photo-1512685076844-4161e436c4f5?w=900&q=70&auto=format&fit=crop" alt="Empanadas lined up on a floured counter" loading="lazy"></div>
    <h3>Empanadas</h3>
    <p>The savory side of the counter. Reviewers mention spinach and feta, chicken, and a breakfast empanada.</p>
    <ul class="tags"><li>Spinach and feta</li><li>Chicken</li><li>Breakfast</li></ul>
@@ -200,7 +199,7 @@ footer b{font:400 21px "DM Serif Display",serif;color:#fff;display:block;margin-
  </div>
 </div></section>
 
-<section class="party g" id="party"><div class="in">
+<section class="party" id="party"><div class="in">
  <div class="t">
   <h2>Birthday parties at the Boutique</h2>
   <p>One parent wrote about their daughter's birthday party here: a colorful little shop, patient staff, and ice cream the kids loved. Call to ask about yours.</p>
