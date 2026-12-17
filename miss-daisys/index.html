@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Miss Daisy's | Florist in Bordentown, NJ (concept)</title>
+<meta name="description" content="Miss Daisy's, a small florist in Bordentown NJ. Fresh bouquets and arrangements picked to your budget. Monday to Saturday. 4.8 stars from 19 Google reviews. (609) 227-3248.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Florist","name":"Miss Daisy's","telephone":"+1-609-227-3248","address":{"@type":"PostalAddress","addressLocality":"Bordentown","addressRegion":"NJ","postalCode":"08505"},"openingHours":["Mo-Fr 10:00-18:00","Sa 10:00-17:00"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"19"}}</script>
+<style>
+:root{
+ --rose:#C24F66;--rose-dk:#A63F55;--sage:#8FAA8B;--cocoa:#2A2420;
+ --paper:#FBF8F5;--line:#E8E0D8;--muted:#6F665F;--ondark:#E6DDD5;
+ --r:2px;--out:cubic-bezier(.16,1,.3,1);--ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:76px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:400 17px/1.65 Mulish,system-ui,sans-serif;color:var(--cocoa);background:var(--paper);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.g{padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.note{background:var(--cocoa);color:var(--ondark);font-size:13px;text-align:center;padding:7px 16px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:var(--r);background:var(--rose);color:#fff;font:700 16px Mulish,sans-serif;text-decoration:none;border:1.5px solid var(--rose);transition:background-color .22s var(--ease),border-color .22s var(--ease),color .22s var(--ease),transform .15s var(--ease)}
+.btn:hover{background:var(--rose-dk);border-color:var(--rose-dk)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:var(--cocoa);border-color:var(--cocoa)}
+.btn.line:hover{background:var(--cocoa);color:#fff}
+.btn.wline{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.wline:hover{background:#fff;color:var(--cocoa);border-color:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:28px;height:72px}
+.logo{text-decoration:none;line-height:1.05}
+.logo b{display:block;font:600 27px "Bodoni Moda",serif;white-space:nowrap}
+.logo small{display:block;font-size:13px;color:var(--muted);margin-top:3px}
+nav ul{display:flex;gap:26px;list-style:none;margin-left:auto;font-weight:600}
+nav ul a{text-decoration:none;transition:color .2s}
+nav ul a:hover{color:var(--rose)}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+.narrow{display:none}
+
+/* hero */
+.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(36px,5vw,72px)}
+.hero h1{font-size:clamp(40px,5vw,66px);margin-bottom:20px}
+.hero p.lead{font-size:19px;color:#4a413b;max-width:29em;margin-bottom:30px}
+.hero .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.8;background:#e9e1d9}
+.hero .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:settle 2.2s var(--out) forwards}
+@keyframes settle{to{transform:none}}
+.rise{opacity:0;transform:translateY(14px);animation:rise .8s var(--out) forwards;animation-delay:var(--d,.3s)}
+@keyframes rise{to{opacity:1;transform:none}}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line);font-size:15px;color:#4a413b}
+.facts span{display:inline-flex;align-items:center;gap:9px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--sage);flex:none}
+.closed .dot{background:var(--rose)}
+
+section.c{padding-block:clamp(60px,8.5vw,112px)}
+h2{font-size:clamp(32px,3.8vw,50px);margin-bottom:14px}
+.lede{max-width:34em;font-size:18px;color:#4a413b;margin-bottom:40px;text-wrap:pretty}
+
+/* picker */
+.pick{background:#fff;border-block:1px solid var(--line)}
+.pick .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,4vw,64px);align-items:start}
+.pick .ph{position:relative;aspect-ratio:4/4.6;border-radius:var(--r);overflow:hidden;background:#ece5de}
+.pick .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .28s var(--ease)}
+.pick .ph img.on{opacity:1}
+fieldset{border:0;margin-bottom:24px}
+legend{font:600 22px "Bodoni Moda",serif;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{appearance:none;font:600 16px Mulish,sans-serif;color:var(--cocoa);background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);min-height:46px;padding:0 16px;cursor:pointer;transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease)}
+.chips button:hover{border-color:var(--sage)}
+.chips button[aria-checked=true]{background:var(--rose);border-color:var(--rose);color:#fff}
+.msg{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--rose);padding:18px 20px;margin-bottom:20px}
+.msg .lbl{font-size:14px;color:var(--muted);margin-bottom:6px}
+.msg p{font-size:17px}
+.hint{font-size:14px;color:var(--muted);margin-top:12px}
+
+/* words */
+.words .in{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,80px);align-items:end}
+.words p.big{font:600 clamp(26px,3vw,40px)/1.2 "Bodoni Moda",serif}
+.words .side p{color:#4a413b;margin-bottom:14px}
+.words .rule{display:block;width:56px;height:2px;background:var(--sage);margin-bottom:20px}
+
+/* strip */
+.strip{padding-bottom:clamp(60px,8.5vw,112px)}
+.reel{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.reel img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+
+/* visit */
+.visit{background:var(--cocoa);color:#fff}
+.visit .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.visit .phone{display:inline-block;font:600 clamp(30px,3vw,40px) "Bodoni Moda",serif;text-decoration:none;border-bottom:2px solid var(--rose);margin:6px 0 18px}
+.visit p{color:var(--ondark);margin-bottom:16px;max-width:30em}
+.status{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:12px;color:#fff}
+.hours{list-style:none;border-top:1px solid #4a403a;margin-bottom:26px}
+.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #4a403a;color:var(--ondark)}
+.hours li.today{color:#fff;font-weight:700}
+.hours li.today span:first-child::after{content:"Today";margin-left:10px;font-size:12px;font-weight:700;background:var(--rose);color:#fff;padding:2px 7px;border-radius:var(--r);vertical-align:2px}
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.6;background:#3a322d}
+.map iframe{width:100%;height:100%;border:0}
+
+footer{background:#1d1916;color:var(--ondark);font-size:14px;padding-block:36px 96px}
+footer .in{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap}
+footer b{font:600 22px "Bodoni Moda",serif;color:#fff;display:block;margin-bottom:4px}
+.callbar{display:none}
+
+@media(max-width:900px){
+ nav ul{display:none}
+ .logo small{display:none}
+ nav .btn{margin-left:auto}
+ .wide{display:none}.narrow{display:inline}
+ .hero .in{grid-template-columns:1fr;padding-top:20px}
+ .hero .ph{order:-1;aspect-ratio:4/3.6}
+ .hero h1{font-size:clamp(36px,10vw,48px)}
+ .hero p.lead{font-size:17px}
+ .pick .wrap,.words .in,.visit .in{grid-template-columns:1fr}
+ .pick .ph{aspect-ratio:4/3}
+ .reel{grid-template-columns:1fr 1fr}
+ .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+}
+@media(prefers-reduced-motion:reduce){
+ .rise{animation:none;opacity:1;transform:none}
+ .hero .ph img{animation:none;transform:none}
+ .pick .ph img{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="note">Website concept for Miss Daisy's. Not the official site yet.</div>
+<header class="g"><nav class="in">
+ <a class="logo" href="#top"><b>Miss Daisy's</b><small>Florist · Bordentown, NJ</small></a>
+ <ul><li><a href="#budget">Bouquet by budget</a></li><li><a href="#visit">Hours</a></li></ul>
+ <a class="btn" href="tel:+16092273248"><span class="wide">Call (609) 227-3248</span><span class="narrow">Call</span></a>
+</nav></header>
+
+<main id="top">
+<section class="hero g"><div class="in">
+ <div>
+  <h1 class="rise" style="--d:.15s">Fresh flowers and bouquets in Bordentown, NJ</h1>
+  <p class="lead rise" style="--d:.3s">A small florist full of charm. Tell us the occasion and what you'd like to spend, and we'll hand-pick the flowers. Ask about same-day local delivery.</p>
+  <div class="cta rise" style="--d:.45s"><a class="btn" href="#budget">Plan a bouquet</a><a class="btn line" href="tel:+16092273248">Call the shop</a></div>
+  <div class="facts rise" style="--d:.6s">
+   <span id="status"><span class="dot"></span><span id="statusText">Monday to Saturday from 10 AM</span></span>
+   <span><strong>4.8</strong>&nbsp;on Google from 19 reviews</span>
+  </div>
+ </div>
+ <div class="ph"><img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=1200&q=75&auto=format&fit=crop" alt="A full mixed bouquet of roses, ranunculus and greenery held in hand" fetchpriority="high"></div>
+</div></section>
+
+<section class="c pick g" id="budget"><div class="in">
+ <h2>A bouquet by budget</h2>
+ <p class="lede">One reviewer gave the florist a budget and got a gorgeous hand-picked bouquet. Choose yours, then call or text it over.</p>
+ <div class="wrap">
+  <div class="ph" aria-hidden="true">
+   <img class="on" data-k="birthday" src="https://images.unsplash.com/photo-1589100534833-475e31a17b4e?w=1000&q=70&auto=format&fit=crop" alt="">
+   <img data-k="thanks" src="https://images.unsplash.com/photo-1523694576729-dc99e9c0f9b4?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+   <img data-k="sympathy" src="https://images.unsplash.com/photo-1572454591674-2739f30d8c40?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+   <img data-k="because" src="https://images.unsplash.com/photo-1567696153798-9111f9cd3d0d?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+  </div>
+  <div>
+   <fieldset><legend>What's it for?</legend>
+    <div class="chips" role="radiogroup" aria-label="Occasion" data-g="occ">
+     <button type="button" role="radio" aria-checked="true" data-v="a birthday" data-k="birthday">Birthday</button>
+     <button type="button" role="radio" aria-checked="false" tabindex="-1" data-v="a thank-you" data-k="thanks">Thank you</button>
+     <button type="button" role="radio" aria-checked="false" tabindex="-1" data-v="sympathy" data-k="sympathy">Sympathy</button>
+     <button type="button" role="radio" aria-checked="false" tabindex="-1" data-v="no special reason, just because" data-k="because">Just because</button>
+    </div>
+   </fieldset>
+   <fieldset><legend>Your budget</legend>
+    <div class="chips" role="radiogroup" aria-label="Budget" data-g="budget">
+     <button type="button" role="radio" aria-checked="false" tabindex="-1" data-v="about $40">About $40</button>
+     <button type="button" role="radio" aria-checked="true" data-v="about $60">About $60</button>
+     <button type="button" role="radio" aria-checked="false" tabindex="-1" data-v="about $80">About $80</button>
+     <button type="button" role="radio" aria-checked="false" tabindex="-1" data-v="$100 or more">$100+</button>
+    </div>
+   </fieldset>
+   <fieldset><legend>Pickup or delivery?</legend>
+    <div class="chips" role="radiogroup" aria-label="Pickup or delivery" data-g="how">
+     <button type="button" role="radio" aria-checked="true" data-v="I'll pick it up.">Pickup</button>
+     <button type="button" role="radio" aria-checked="false" tabindex="-1" data-v="Can it be delivered? I'll send the address.">Delivery</button>
+    </div>
+   </fieldset>
+   <div class="msg" aria-live="polite"><p class="lbl">Your text to (609) 227-3248</p><p id="msg">Hi Miss Daisy's, I'd like a bouquet for a birthday, about $60. I'll pick it up.</p></div>
+   <div class="cta"><a class="btn" id="sms" href="sms:+16092273248">Text this to the shop</a><a class="btn line" href="tel:+16092273248">Call instead</a></div>
+   <p class="hint">Photos are stand-ins. Your bouquet is picked from what's fresh in the shop that day.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="c words g"><div class="in">
+ <p class="big">Reviewers say the flowers last, the bouquets are fresh, and the shop fits right in with old Bordentown.</p>
+ <div class="side">
+  <span class="rule"></span>
+  <p>One customer ordered an arrangement sight unseen for same-day delivery, and the person who got it was overwhelmed.</p>
+  <p>Another called it one of the best experiences they've had at a small flower shop.</p>
+ </div>
+</div></section>
+
+<div class="strip g"><div class="in reel">
+ <img src="https://images.unsplash.com/photo-1497276236755-0f85ba99a126?w=600&q=70&auto=format&fit=crop" alt="Pink garden roses and blue cornflowers in a glass vase" loading="lazy">
+ <img src="https://images.unsplash.com/photo-1523693916903-027d144a2b7d?w=600&q=70&auto=format&fit=crop" alt="Pink roses wrapped in white paper" loading="lazy">
+ <img src="https://images.unsplash.com/photo-1531120364508-a6b656c3e78d?w=600&q=70&auto=format&fit=crop" alt="Wildflowers and a sunflower laid on wooden boards" loading="lazy">
+ <img src="https://images.unsplash.com/photo-1494337095615-b5f370aad75f?w=600&q=70&auto=format&fit=crop" alt="Orange and white roses wrapped on linen" loading="lazy">
+</div></div>
+
+<section class="c visit g" id="visit"><div class="in">
+ <div>
+  <h2>Call or stop in</h2>
+  <a class="phone" href="tel:+16092273248">(609) 227-3248</a>
+  <p>Downtown Bordentown, NJ 08505. Call for directions to the shop.</p>
+  <p class="status" id="now"><span class="dot"></span><span id="nowText">Monday to Saturday from 10 AM</span></p>
+  <ul class="hours" id="hours">
+   <li data-d="1"><span>Monday</span><span>10 AM – 6 PM</span></li>
+   <li data-d="2"><span>Tuesday</span><span>10 AM – 6 PM</span></li>
+   <li data-d="3"><span>Wednesday</span><span>10 AM – 6 PM</span></li>
+   <li data-d="4"><span>Thursday</span><span>10 AM – 6 PM</span></li>
+   <li data-d="5"><span>Friday</span><span>10 AM – 6 PM</span></li>
+   <li data-d="6"><span>Saturday</span><span>10 AM – 5 PM</span></li>
+   <li data-d="0"><span>Sunday</span><span>Closed</span></li>
+  </ul>
+  <div class="cta"><a class="btn" href="tel:+16092273248">Call the shop</a><a class="btn wline" href="https://www.google.com/maps/search/?api=1&query=Miss+Daisy's+Bordentown+NJ">Open in Maps</a></div>
+ </div>
+ <div class="map"><iframe title="Map of Miss Daisy's in Bordentown NJ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=40.1482352,-74.7132565&z=16&output=embed"></iframe></div>
+</div></section>
+</main>
+
+<footer class="g"><div class="in">
+ <div><b>Miss Daisy's</b>Florist · Bordentown, NJ · (609) 227-3248</div>
+ <div>Website concept by Liev Grushin. Photos from Unsplash: stock photos stand in for your own.</div>
+</div></footer>
+<a class="btn callbar" href="tel:+16092273248">Call (609) 227-3248</a>
+
+<script>
+(function(){
+ var S={occ:'a birthday',budget:'about $60',how:"I'll pick it up."};
+ var msg=document.getElementById('msg'),sms=document.getElementById('sms'),imgs=[].slice.call(document.querySelectorAll('.pick .ph img'));
+ function render(){var t="Hi Miss Daisy's, I'd like a bouquet for "+S.occ+", "+S.budget+". "+S.how;msg.textContent=t;sms.href='sms:+16092273248?&body='+encodeURIComponent(t)}
+ [].slice.call(document.querySelectorAll('.chips')).forEach(function(grp){
+  var bs=[].slice.call(grp.querySelectorAll('button')),key=grp.dataset.g;
+  function pick(b,focus){bs.forEach(function(x){var on=x===b;x.setAttribute('aria-checked',on);x.tabIndex=on?0:-1});S[key]=b.dataset.v;
+   if(b.dataset.k)imgs.forEach(function(im){im.classList.toggle('on',im.dataset.k===b.dataset.k)});render();if(focus)b.focus()}
+  bs.forEach(function(b,i){b.addEventListener('click',function(){pick(b)});b.addEventListener('keydown',function(e){var s=e.key==='ArrowRight'||e.key==='ArrowDown'?1:e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:0;if(s){e.preventDefault();pick(bs[(i+s+bs.length)%bs.length],true)}})});
+ });
+ render();
+
+ var H=[null,[10,18],[10,18],[10,18],[10,18],[10,18],[10,17]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function fmt(h){return (h%12||12)+(h<12?' AM':' PM')}
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ function g(t){return p.find(function(x){return x.type===t}).value}
+ var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')],hr=(+g('hour'))%24+(+g('minute'))/60;
+ var t=H[wd],open=t&&hr>=t[0]&&hr<t[1],m;
+ if(open)m='Open now until '+fmt(t[1]);
+ else{var k=wd;for(var i=0;i<8;i++){var s=H[k];if(s&&(i>0||hr<s[0])){m='Closed now · opens '+(i===0?'today':i===1?'tomorrow':N[k])+' at '+fmt(s[0]);break}k=(k+1)%7}}
+ document.getElementById('statusText').textContent=m;document.getElementById('nowText').textContent=m;
+ if(!open){document.getElementById('status').classList.add('closed');document.getElementById('now').classList.add('closed')}
+ var row=document.querySelector('#hours li[data-d="'+wd+'"]');if(row)row.classList.add('today');
+})();
+</script>
+</body>
+</html>
