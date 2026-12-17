@@ -224,8 +224,8 @@ footer b{font:700 22px "Saira Condensed",sans-serif;color:#fff;display:block;mar
 (function(){
  var phs=[].slice.call(document.querySelectorAll('.steps .ph'));
  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.3});
-  phs.forEach(function(p){io.observe(p)});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.querySelector('.ph').classList.add('on');io.unobserve(e.target)}})},{threshold:.2});
+  phs.forEach(function(p){io.observe(p.parentNode)});
  }else{phs.forEach(function(p){p.classList.add('on')})}
 
  var H=[null,[8,17],[8,17],[8,17],[8,17],[8,17],[8,17]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
