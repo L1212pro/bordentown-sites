@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Addie's Hair Gallery | Hair salon and art gallery on Farnsworth Ave, Bordentown (concept)</title>
+<meta name="description" content="Highlights, color and haircuts for the whole family at Addie's Hair Gallery, 201 Farnsworth Ave, Bordentown NJ. A salon with Addie's paintings and handmade jewelry on the walls.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Addie's Hair Gallery","telephone":"+1-609-508-4156","email":"addieshairgallery@yahoo.com","address":{"@type":"PostalAddress","streetAddress":"201 Farnsworth Ave","addressLocality":"Bordentown","addressRegion":"NJ","postalCode":"08505"},"openingHours":"Mo-Sa 09:30-17:30","sameAs":["https://facebook.com/hairdresserAddie"]}</script>
+<style>
+:root{
+ --wall:#E6E9E2;--spruce:#1F2E2B;--ochre:#C3871C;--line:#C9CEC5;--muted:#56605B;--soft:#CBD3CC;
+ --r:2px;--out:cubic-bezier(.16,1,.3,1);--spring:cubic-bezier(.34,1.45,.5,1);--ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:76px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:400 17px/1.65 Karla,system-ui,sans-serif;color:var(--spruce);background:var(--wall);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance}
+:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+.g{padding-inline:max(5vw,16px)}
+.in{max-width:1220px;margin:auto}
+.note{background:var(--spruce);color:var(--soft);font-size:13px;text-align:center;padding:7px 16px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:var(--r);background:var(--spruce);color:#fff;font:600 16px Karla,sans-serif;text-decoration:none;border:1.5px solid var(--spruce);transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .15s var(--ease)}
+.btn:hover{background:var(--ochre);border-color:var(--ochre);color:var(--spruce)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:var(--spruce)}
+.btn.line:hover{background:var(--spruce);color:#fff;border-color:var(--spruce)}
+.btn.white{background:#fff;color:var(--spruce);border-color:#fff}
+.btn.white:hover{background:var(--ochre);border-color:var(--ochre)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+header{position:sticky;top:0;z-index:20;background:var(--wall);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:30px;height:72px}
+.logo{text-decoration:none;line-height:1}
+.logo b{display:block;font:500 26px "Bodoni Moda",serif}
+.logo small{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+nav ul{display:flex;gap:26px;list-style:none;margin-left:auto}
+nav ul a{text-decoration:none;font-weight:500;position:relative}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1.5px;background:var(--ochre);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--out)}
+nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* frames */
+.frame{background:#fff;border:10px solid var(--spruce);padding:14px;box-shadow:0 18px 30px -18px rgba(31,46,43,.45);position:relative;transition:transform .45s var(--out),box-shadow .45s var(--out)}
+.frame::after{content:"";position:absolute;inset:13px;border:1px solid var(--ochre);pointer-events:none}
+.frame img{width:100%;object-fit:cover}
+.frame:hover{transform:translateY(-4px);box-shadow:0 26px 36px -20px rgba(31,46,43,.5)}
+.label{background:#fff;padding:14px 16px 13px;font-size:14px;line-height:1.45;color:var(--muted);border-left:3px solid var(--ochre);max-width:280px}
+.label b{display:block;color:var(--spruce);font-weight:600;font-size:15px}
+
+/* hero */
+.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding-block:56px 80px}
+.hero h1{font-size:clamp(38px,4.4vw,60px);margin-bottom:22px}
+.hero p.lead{font-size:19px;max-width:29em;margin-bottom:30px}
+.rise{opacity:0;transform:translateY(14px);animation:rise .8s var(--out) forwards;animation-delay:var(--d,.4s)}
+@keyframes rise{to{opacity:1;transform:none}}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:15px}
+.dot{width:9px;height:9px;border-radius:50%;background:#2E7D4F;box-shadow:0 0 0 0 rgba(46,125,79,.45);animation:ping 2.2s infinite}
+.closed .dot{background:#A0462B;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(46,125,79,0)}100%{box-shadow:0 0 0 0 rgba(46,125,79,0)}}
+.hang{position:relative;padding-top:26px}
+.hang .wire{position:absolute;top:0;left:50%;width:120px;height:28px;margin-left:-60px;border:1.5px solid var(--muted);border-bottom:0;border-radius:60px 60px 0 0/28px 28px 0 0;opacity:.5}
+.hang .frame{transform-origin:50% 0;opacity:0;animation:hang 1.3s var(--spring) .2s forwards}
+@keyframes hang{0%{opacity:0;transform:translateY(-18px) rotate(-2deg)}35%{opacity:1}100%{opacity:1;transform:none}}
+.hang .frame img{aspect-ratio:4/5;object-position:50% 30%}
+.hang .label{position:absolute;right:-24px;bottom:-30px}
+
+section{padding-block:clamp(64px,9vw,116px)}
+h2{font-size:clamp(34px,4vw,54px);margin-bottom:14px}
+.lede{max-width:34em;font-size:18px;margin-bottom:48px}
+
+/* services wall */
+.wallgrid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:auto auto;gap:48px 56px;align-items:start}
+.piece .frame{margin-bottom:18px}
+.p1{grid-row:span 2}
+.p1 .frame img{aspect-ratio:4/5}
+.p2 .frame img,.p3 .frame img{aspect-ratio:3/2}
+.tilt{transform:rotate(var(--t,-1.2deg));transition:transform .9s var(--spring)}
+.tilt.on{transform:none}
+.more{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--spruce)}
+.more div{padding:22px 24px 0 0}
+.more div+div{padding-left:24px;border-left:1px solid var(--line)}
+.more h3{font-size:22px;margin-bottom:6px}
+.more p{font-size:16px;color:var(--muted)}
+
+/* gallery band */
+.band{background:var(--spruce);color:#fff}
+.band .in{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.band .lede{color:var(--soft);margin-bottom:30px}
+.band .frame{border-color:#0f1817}
+.band .frame img{aspect-ratio:5/4}
+
+/* reviews */
+.rev .in{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+.score{font:500 clamp(88px,10vw,140px)/.9 "Bodoni Moda",serif}
+.score small{display:block;font:400 16px/1.5 Karla,sans-serif;color:var(--muted);margin-top:14px}
+.themes{list-style:none;border-top:1px solid var(--spruce)}
+.themes li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.themes span:first-child{font:500 26px "Bodoni Moda",serif}
+.themes span:last-child{font-size:15px;color:var(--muted);white-space:nowrap}
+.src{font-size:13.5px;color:var(--muted);margin-top:16px}
+
+/* visit */
+.visit{background:#fff}
+.visit .in{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:44px;align-items:start}
+.visit address{font:500 28px/1.25 "Bodoni Moda",serif;font-style:normal;margin-bottom:14px}
+.visit p{margin-bottom:24px;color:#33403c}
+.hours{background:var(--wall);padding:26px 26px 18px}
+.hours h3{font-size:26px}
+.hours .now{font-size:15px;color:var(--muted);margin:2px 0 10px}
+.hours ol{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours li:last-child{border:0}
+.hours .off{color:#7d8681}
+.hours li.today{font-weight:600;box-shadow:inset 3px 0 0 var(--ochre);padding-left:12px}
+.map{width:100%;height:100%;min-height:380px;border:0}
+footer{background:var(--spruce);color:#a8b2ac;font-size:14px;padding:30px 0 104px}
+footer .in{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap}
+.callbar{display:none}
+
+@media(max-width:960px){
+ nav ul{display:none}nav .btn{margin-left:auto}
+ .hero .in,.band .in,.rev .in,.visit .in,.wallgrid{grid-template-columns:minmax(0,1fr)}
+ .p1{grid-row:auto}
+ .hero .in{padding-block:32px 72px;gap:40px}
+ .hang{max-width:460px;width:100%;margin-inline:auto}
+ .hang .label{right:-6px;bottom:-34px}
+ .band .in,.rev .in{gap:40px}
+ .more{grid-template-columns:minmax(0,1fr)}
+ .more div,.more div+div{padding:20px 0 4px;border-left:0}
+ .more div+div{border-top:1px solid var(--line)}
+ .callbar{display:flex;position:fixed;inset:auto 12px 12px;z-index:30;box-shadow:0 8px 24px rgba(31,46,43,.35)}
+}
+@media(max-width:560px){
+ .cta .btn{width:100%}
+ .frame{border-width:8px;padding:10px}.frame::after{inset:9px}
+ .label{max-width:240px}
+ .logo small{display:none}
+ .logo b{font-size:22px;white-space:nowrap}
+ nav .btn{padding:0 14px;white-space:nowrap}
+ .hero h1{font-size:34px}
+ .themes span:first-child{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .rise,.hang .frame{opacity:1!important;transform:none!important}
+ .tilt{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="note">Website concept made for Addie's Hair Gallery. A free preview, not the official site.</div>
+<header class="g"><nav class="in">
+ <a class="logo" href="./"><b>Addie's Hair Gallery</b><small>Salon &amp; art · 201 Farnsworth Ave</small></a>
+ <ul><li><a href="#services">Services</a></li><li><a href="#gallery">The gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul>
+ <a class="btn" href="tel:+16095084156">Call to book</a>
+</nav></header>
+
+<main>
+<section class="hero g" style="padding-block:0"><div class="in">
+ <div>
+  <h1 class="rise" style="--d:.1s">Highlights, color and haircuts on Farnsworth Avenue in Bordentown</h1>
+  <p class="lead rise" style="--d:.25s">A hair salon inside a little art gallery. Addie cuts and colors for the whole family, with her own paintings and handmade jewelry on the walls around you.</p>
+  <div class="cta rise" style="--d:.35s"><a class="btn" href="tel:+16095084156">Call (609) 508-4156</a><a class="btn line" href="#services">See services</a></div>
+  <div class="status rise" style="--d:.45s" id="status"><span class="dot"></span><span id="statusText">Open Monday to Saturday, 9:30 AM to 5:30 PM</span></div>
+ </div>
+ <div class="hang">
+  <span class="wire" aria-hidden="true"></span>
+  <div class="frame"><img src="https://images.unsplash.com/photo-1605980626247-eb3a2f10ec8f?auto=format&fit=crop&w=1000&h=1250&q=76" alt="Hair sectioned in foils for highlights"></div>
+  <p class="label rise" style="--d:1.2s"><b>Highlights</b>Foils, color and toner. The salon's most-reviewed service on Google.</p>
+ </div>
+</div></section>
+
+<section id="services" class="g"><div class="in">
+ <h2>Services</h2>
+ <p class="lede">Addie listens first, then gets to work. Call for prices and the next open chair.</p>
+ <div class="wallgrid">
+  <div class="piece p1"><div class="tilt" style="--t:-1.4deg"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1682450285233-1fb10d4a4616?auto=format&fit=crop&w=900&h=1125&q=72" alt="Long wavy hair with soft blonde highlights"></div></div>
+   <p class="label"><b>Highlights &amp; color</b>Full and partial highlights, all-over color and toner.</p></div>
+  <div class="piece p2"><div class="tilt" style="--t:1.2deg"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1700760934268-8aa0ef52ce0a?auto=format&fit=crop&w=900&h=600&q=72" alt="A stylist cutting wet hair with scissors"></div></div>
+   <p class="label"><b>Women's cuts</b>Layered cuts, trims and reshaping.</p></div>
+  <div class="piece p3"><div class="tilt" style="--t:-.9deg"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1635273051839-003bf06a8751?auto=format&fit=crop&w=900&h=600&q=72" alt="A short men's haircut with clippers"></div></div>
+   <p class="label"><b>Men's &amp; kids' cuts</b>Quick, neat cuts for the rest of the family.</p></div>
+ </div>
+ <div class="more">
+  <div><h3>Walk-ins</h3><p>Passing through town? Call first and Addie will tell you if the chair is free.</p></div>
+  <div><h3>Bring a photo</h3><p>Show the color or cut you like and talk it through before anything starts.</p></div>
+  <div><h3>Parking</h3><p>On Farnsworth Avenue, or in the lot right behind the salon.</p></div>
+ </div>
+</div></section>
+
+<section id="gallery" class="band g"><div class="in">
+ <div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1658301720419-d1c963f7993b?auto=format&fit=crop&w=1000&h=800&q=72" alt="Paintbrushes resting on a wooden palette"></div>
+ <div>
+  <h2>A gallery while you wait</h2>
+  <p class="lede">Addie is a painter too. Her paintings and handmade jewelry hang and sit around the salon, and you are welcome to look around and ask about any piece.</p>
+  <a class="btn white" href="https://facebook.com/hairdresserAddie" target="_blank" rel="noopener">See new work on Facebook</a>
+ </div>
+</div></section>
+
+<section id="reviews" class="rev g"><div class="in">
+ <div><h2>Reviews</h2><div class="score">4.8<small>average from 183 Google reviews</small></div></div>
+ <div>
+  <p class="lede" style="margin-bottom:24px">What people mention most when they review Addie's on Google:</p>
+  <ul class="themes">
+   <li><span>Highlights</span><span>21 reviews</span></li>
+   <li><span>Layered haircuts</span><span>3 reviews</span></li>
+   <li><span>Men's haircuts</span><span>3 reviews</span></li>
+   <li><span>A talented artist</span><span>2 reviews</span></li>
+  </ul>
+  <p class="src">Source: Addie's Hair Gallery on Google Maps, December 2026. Facebook: 100% recommend from 13 reviews.</p>
+ </div>
+</div></section>
+
+<section id="visit" class="visit g"><div class="in">
+ <div>
+  <h2>Visit</h2>
+  <address>201 Farnsworth Ave<br>Bordentown, NJ 08505</address>
+  <p><a href="tel:+16095084156">(609) 508-4156</a><br><a href="mailto:addieshairgallery@yahoo.com">addieshairgallery@yahoo.com</a></p>
+  <div class="cta"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Addie%27s+Hair+Gallery+201+Farnsworth+Ave+Bordentown+NJ" target="_blank" rel="noopener">Get directions</a></div>
+ </div>
+ <div class="hours">
+  <h3>Hours</h3>
+  <p class="now" id="now">&nbsp;</p>
+  <ol id="hours">
+   <li data-d="1"><span>Monday</span><span>9:30 AM – 5:30 PM</span></li>
+   <li data-d="2"><span>Tuesday</span><span>9:30 AM – 5:30 PM</span></li>
+   <li data-d="3"><span>Wednesday</span><span>9:30 AM – 5:30 PM</span></li>
+   <li data-d="4"><span>Thursday</span><span>9:30 AM – 5:30 PM</span></li>
+   <li data-d="5"><span>Friday</span><span>9:30 AM – 5:30 PM</span></li>
+   <li data-d="6"><span>Saturday</span><span>9:30 AM – 5:30 PM</span></li>
+   <li data-d="0" class="off"><span>Sunday</span><span>Closed</span></li>
+  </ol>
+ </div>
+ <iframe class="map" loading="lazy" title="Map to Addie's Hair Gallery" src="https://www.google.com/maps?q=201+Farnsworth+Ave,+Bordentown,+NJ+08505&output=embed"></iframe>
+</div></section>
+</main>
+<footer class="g"><div class="in"><span>© 2026 Addie's Hair Gallery · 201 Farnsworth Ave, Bordentown NJ · (609) 508-4156</span><span>Design concept, not the official website. Stock photos stand in for your own.</span></div></footer>
+<a class="btn callbar" href="tel:+16095084156">Call to book (609) 508-4156</a>
+
+<script>
+(function(){
+ // framed pieces straighten as they come into view
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -18% 0px'});
+ document.querySelectorAll('.tilt').forEach(function(el){io.observe(el)});
+
+ // open / closed from the real hours
+ var H=[null,[9.5,17.5],[9.5,17.5],[9.5,17.5],[9.5,17.5],[9.5,17.5],[9.5,17.5]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function fmt(h){var m=Math.round((h%1)*60),hh=Math.floor(h);return (hh%12||12)+(m?':'+('0'+m).slice(-2):'')+(hh<12?' AM':' PM')}
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ function g(t){return p.find(function(x){return x.type===t}).value}
+ var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')],hr=(+g('hour'))%24+(+g('minute'))/60;
+ var t=H[wd],open=t&&hr>=t[0]&&hr<t[1],msg;
+ if(open)msg='Open now until '+fmt(t[1]);
+ else{var k=wd;for(var i=0;i<8;i++){var s=H[k];if(s&&(i>0||hr<s[0])){msg='Closed now · opens '+(i===0?'today':i===1?'tomorrow':N[k])+' at '+fmt(s[0]);break}k=(k+1)%7}}
+ document.getElementById('statusText').textContent=msg;
+ document.getElementById('now').textContent=msg;
+ if(!open)document.getElementById('status').classList.add('closed');
+ var row=document.querySelector('#hours li[data-d="'+wd+'"]');if(row)row.classList.add('today');
+})();
+</script>
+</body>
+</html>
