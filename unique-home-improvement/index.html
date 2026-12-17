@@ -123,10 +123,16 @@ footer{background:var(--slate);color:var(--ondark);font-size:14px;padding-block:
 footer .in{display:flex;justify-content:space-between;gap:14px 32px;flex-wrap:wrap}
 footer b{display:block;color:#fff;font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
 .callbar{display:none}
+.narrow{display:none}
 
 @media(max-width:900px){
  nav ul{display:none}
  nav .btn{margin-left:auto}
+ .wide{display:none}.narrow{display:inline}
+ .mark small{display:none}
+ .panel.hero{padding-bottom:96px}
+ .pin::after{display:none}
+ .pin[aria-selected=true]::after{display:block}
  .panel{padding:104px 16px 32px}
  .panel .cta{flex-direction:column;width:100%}
  .panel .btn{width:100%}
@@ -148,7 +154,7 @@ footer b{display:block;color:#fff;font-size:14px;letter-spacing:.14em;text-trans
 <header class="g" id="hdr"><nav class="in">
  <a class="mark" href="#top"><b>Unique Home Improvement</b><small>Roofing · Siding · Gutters · Bordentown, NJ</small></a>
  <ul><li><a href="#roofing">Services</a></li><li><a href="#house">Your house</a></li><li><a href="#storm">Storm damage</a></li><li><a href="#visit">Hours</a></li></ul>
- <a class="btn" href="tel:+16096000462">Call (609) 600-0462</a>
+ <a class="btn" href="tel:+16096000462"><span class="wide">Call (609) 600-0462</span><span class="narrow">Call</span></a>
 </nav></header>
 
 <main id="top">
@@ -189,10 +195,10 @@ footer b{display:block;color:#fff;font-size:14px;letter-spacing:.14em;text-trans
   <div>
    <div class="pic pics" id="pics" role="tablist" aria-label="Parts of the house">
     <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1400&q=72&auto=format&fit=crop" alt="A two-story shingle-sided house with a dark roof, gutters and many windows" loading="lazy">
-    <button class="pin" role="tab" id="p-roof" aria-controls="card" aria-selected="true" data-k="roof" data-label="Roof" style="left:27.5%;top:37.5%"></button>
-    <button class="pin" role="tab" id="p-siding" aria-controls="card" aria-selected="false" tabindex="-1" data-k="siding" data-label="Siding" style="left:75%;top:36%"></button>
+    <button class="pin" role="tab" id="p-roof" aria-controls="card" aria-selected="true" data-k="roof" data-label="Roof" style="left:33%;top:33.5%"></button>
+    <button class="pin" role="tab" id="p-siding" aria-controls="card" aria-selected="false" tabindex="-1" data-k="siding" data-label="Siding" style="left:21%;top:44%"></button>
     <button class="pin" role="tab" id="p-gutters" aria-controls="card" aria-selected="false" tabindex="-1" data-k="gutters" data-label="Gutters" style="left:46.7%;top:50.6%"></button>
-    <button class="pin" role="tab" id="p-windows" aria-controls="card" aria-selected="false" tabindex="-1" data-k="windows" data-label="Windows" style="left:66%;top:49%"></button>
+    <button class="pin" role="tab" id="p-windows" aria-controls="card" aria-selected="false" tabindex="-1" data-k="windows" data-label="Windows" style="left:67.7%;top:46.9%"></button>
    </div>
    <p class="hint">Stock photo: picture your own house.</p>
   </div>
